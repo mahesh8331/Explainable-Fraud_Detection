@@ -1,0 +1,5122 @@
+[
+  {
+    "TransactionID": 3431193,
+    "score": 8.307,
+    "probability": 0.9998,
+    "cardholder_history": {
+      "earlier_payments": 9,
+      "earlier_known_frauds": 8
+    },
+    "card_history": {
+      "earlier_payments": 347,
+      "earlier_known_frauds": 8
+    },
+    "feature_group_effect": {
+      "Fraud history of card / cardholder": 11.042,
+      "V columns (anonymous)": 0.583,
+      "Amount": 0.364,
+      "Other": 0.186,
+      "D columns (time gaps)": 0.152,
+      "How often the card/address was seen": 0.096,
+      "C columns (counts)": 0.061,
+      "Identity columns": 0.041,
+      "Card and address columns": -0.019
+    },
+    "top_features_shap": [
+      {
+        "feature": "holder_fraud_rate",
+        "value": 0.8,
+        "shap": 8.5072
+      },
+      {
+        "feature": "holder_prev_fraud",
+        "value": 2.197,
+        "shap": 2.8046
+      },
+      {
+        "feature": "holder_prev_count",
+        "value": 2.303,
+        "shap": -0.6834
+      },
+      {
+        "feature": "TransactionAmt",
+        "value": 1.533,
+        "shap": 0.3637
+      },
+      {
+        "feature": "card_prev_count",
+        "value": 5.852,
+        "shap": 0.1585
+      },
+      {
+        "feature": "V307",
+        "value": 1.582,
+        "shap": 0.1445
+      },
+      {
+        "feature": "card_fraud_rate",
+        "value": 0.023,
+        "shap": 0.1291
+      },
+      {
+        "feature": "card_prev_fraud",
+        "value": 2.197,
+        "shap": 0.1258
+      },
+      {
+        "feature": "V308",
+        "value": 3.363,
+        "shap": 0.1218
+      },
+      {
+        "feature": "V62",
+        "value": 4.826,
+        "shap": 0.1138
+      }
+    ],
+    "top_features_leave_one_out": [
+      {
+        "feature": "holder_fraud_rate",
+        "value": 0.8,
+        "effect": 9.573
+      },
+      {
+        "feature": "holder_prev_fraud",
+        "value": 2.197,
+        "effect": 3.6422
+      },
+      {
+        "feature": "V307",
+        "value": 1.582,
+        "effect": 1.8413
+      },
+      {
+        "feature": "TransactionAmt",
+        "value": 1.533,
+        "effect": 0.4592
+      },
+      {
+        "feature": "V280",
+        "value": 1.293,
+        "effect": 0.3593
+      },
+      {
+        "feature": "V308",
+        "value": 3.363,
+        "effect": 0.3513
+      },
+      {
+        "feature": "card_prev_count",
+        "value": 5.852,
+        "effect": 0.3384
+      },
+      {
+        "feature": "hour",
+        "value": 3.0,
+        "effect": 0.2839
+      },
+      {
+        "feature": "card2",
+        "value": -1.61,
+        "effect": 0.272
+      },
+      {
+        "feature": "V317",
+        "value": 1.542,
+        "effect": 0.1658
+      }
+    ]
+  },
+  {
+    "TransactionID": 3459784,
+    "score": 8.224,
+    "probability": 0.9997,
+    "cardholder_history": {
+      "earlier_payments": 12,
+      "earlier_known_frauds": 12
+    },
+    "card_history": {
+      "earlier_payments": 638,
+      "earlier_known_frauds": 47
+    },
+    "feature_group_effect": {
+      "Fraud history of card / cardholder": 10.843,
+      "Amount": 0.534,
+      "Other": 0.427,
+      "Card and address columns": 0.422,
+      "V columns (anonymous)": 0.24,
+      "D columns (time gaps)": -0.174,
+      "How often the card/address was seen": 0.109,
+      "Identity columns": 0.068,
+      "C columns (counts)": -0.046
+    },
+    "top_features_shap": [
+      {
+        "feature": "holder_fraud_rate",
+        "value": 0.923,
+        "shap": 8.8447
+      },
+      {
+        "feature": "holder_prev_fraud",
+        "value": 2.565,
+        "shap": 2.3581
+      },
+      {
+        "feature": "holder_prev_count",
+        "value": 2.565,
+        "shap": -0.7858
+      },
+      {
+        "feature": "TransactionAmt",
+        "value": 1.746,
+        "shap": 0.5341
+      },
+      {
+        "feature": "card_fraud_rate",
+        "value": 0.074,
+        "shap": 0.2617
+      },
+      {
+        "feature": "V130",
+        "value": 9.811,
+        "shap": -0.2271
+      },
+      {
+        "feature": "hour",
+        "value": 19.0,
+        "shap": 0.1744
+      },
+      {
+        "feature": "card4",
+        "value": 5.0,
+        "shap": 0.172
+      },
+      {
+        "feature": "card_prev_fraud",
+        "value": 3.871,
+        "shap": 0.1279
+      },
+      {
+        "feature": "V308",
+        "value": 0.563,
+        "shap": 0.1278
+      }
+    ],
+    "top_features_leave_one_out": [
+      {
+        "feature": "holder_fraud_rate",
+        "value": 0.923,
+        "effect": 10.267
+      },
+      {
+        "feature": "holder_prev_fraud",
+        "value": 2.565,
+        "effect": 3.5038
+      },
+      {
+        "feature": "V307",
+        "value": 1.665,
+        "effect": 2.3618
+      },
+      {
+        "feature": "TransactionAmt",
+        "value": 1.746,
+        "effect": 0.6814
+      },
+      {
+        "feature": "V308",
+        "value": 0.563,
+        "effect": 0.4193
+      },
+      {
+        "feature": "M4",
+        "value": 4.0,
+        "effect": 0.3498
+      },
+      {
+        "feature": "card4",
+        "value": 5.0,
+        "effect": 0.347
+      },
+      {
+        "feature": "card_fraud_rate",
+        "value": 0.074,
+        "effect": 0.3372
+      },
+      {
+        "feature": "D1",
+        "value": -0.258,
+        "effect": 0.2826
+      },
+      {
+        "feature": "V280",
+        "value": 0.046,
+        "effect": 0.26
+      }
+    ]
+  },
+  {
+    "TransactionID": 3411309,
+    "score": 8.047,
+    "probability": 0.9997,
+    "cardholder_history": {
+      "earlier_payments": 18,
+      "earlier_known_frauds": 18
+    },
+    "card_history": {
+      "earlier_payments": 183,
+      "earlier_known_frauds": 18
+    },
+    "feature_group_effect": {
+      "Fraud history of card / cardholder": 10.587,
+      "V columns (anonymous)": 1.098,
+      "Other": 0.201,
+      "C columns (counts)": 0.126,
+      "Card and address columns": 0.096,
+      "How often the card/address was seen": 0.074,
+      "Amount": 0.057,
+      "Identity columns": 0.042,
+      "D columns (time gaps)": -0.037
+    },
+    "top_features_shap": [
+      {
+        "feature": "holder_fraud_rate",
+        "value": 0.947,
+        "shap": 8.7192
+      },
+      {
+        "feature": "holder_prev_fraud",
+        "value": 2.944,
+        "shap": 2.4236
+      },
+      {
+        "feature": "holder_prev_count",
+        "value": 2.944,
+        "shap": -1.0276
+      },
+      {
+        "feature": "card_fraud_rate",
+        "value": 0.098,
+        "shap": 0.3856
+      },
+      {
+        "feature": "V307",
+        "value": 0.531,
+        "shap": 0.1862
+      },
+      {
+        "feature": "V133",
+        "value": 1.615,
+        "shap": 0.1389
+      },
+      {
+        "feature": "V102",
+        "value": 5.497,
+        "shap": 0.1385
+      },
+      {
+        "feature": "V294",
+        "value": 1.039,
+        "shap": 0.1285
+      },
+      {
+        "feature": "M9",
+        "value": 3.0,
+        "shap": 0.0924
+      },
+      {
+        "feature": "M6",
+        "value": 3.0,
+        "shap": -0.0922
+      }
+    ],
+    "top_features_leave_one_out": [
+      {
+        "feature": "holder_fraud_rate",
+        "value": 0.947,
+        "effect": 10.2181
+      },
+      {
+        "feature": "holder_prev_fraud",
+        "value": 2.944,
+        "effect": 3.7814
+      },
+      {
+        "feature": "V307",
+        "value": 0.531,
+        "effect": 2.6729
+      },
+      {
+        "feature": "V280",
+        "value": 1.917,
+        "effect": 0.4389
+      },
+      {
+        "feature": "V82",
+        "value": -2.232,
+        "effect": 0.2946
+      },
+      {
+        "feature": "holder_prev_count",
+        "value": 2.944,
+        "effect": -0.2915
+      },
+      {
+        "feature": "V133",
+        "value": 1.615,
+        "effect": 0.2439
+      },
+      {
+        "feature": "V308",
+        "value": 0.763,
+        "effect": 0.2195
+      },
+      {
+        "feature": "addr1",
+        "value": 0.402,
+        "effect": -0.1861
+      },
+      {
+        "feature": "M9",
+        "value": 3.0,
+        "effect": 0.175
+      }
+    ]
+  },
+  {
+    "TransactionID": 3404832,
+    "score": 7.86,
+    "probability": 0.9996,
+    "cardholder_history": {
+      "earlier_payments": 60,
+      "earlier_known_frauds": 60
+    },
+    "card_history": {
+      "earlier_payments": 745,
+      "earlier_known_frauds": 94
+    },
+    "feature_group_effect": {
+      "Fraud history of card / cardholder": 10.409,
+      "V columns (anonymous)": 0.501,
+      "Card and address columns": 0.343,
+      "Other": 0.323,
+      "D columns (time gaps)": 0.262,
+      "Identity columns": 0.25,
+      "Amount": -0.145,
+      "How often the card/address was seen": 0.14,
+      "C columns (counts)": -0.026
+    },
+    "top_features_shap": [
+      {
+        "feature": "holder_fraud_rate",
+        "value": 0.984,
+        "shap": 8.555
+      },
+      {
+        "feature": "holder_prev_fraud",
+        "value": 4.111,
+        "shap": 2.3599
+      },
+      {
+        "feature": "holder_prev_count",
+        "value": 4.111,
+        "shap": -1.0604
+      },
+      {
+        "feature": "card_fraud_rate",
+        "value": 0.126,
+        "shap": 0.4649
+      },
+      {
+        "feature": "ProductCD",
+        "value": 6.0,
+        "shap": 0.3612
+      },
+      {
+        "feature": "C13",
+        "value": 0.504,
+        "shap": -0.3255
+      },
+      {
+        "feature": "id_02",
+        "value": -1.129,
+        "shap": 0.2561
+      },
+      {
+        "feature": "V307",
+        "value": 0.044,
+        "shap": 0.2118
+      },
+      {
+        "feature": "V335",
+        "value": 2.384,
+        "shap": 0.198
+      },
+      {
+        "feature": "TransactionAmt",
+        "value": -1.434,
+        "shap": -0.1446
+      }
+    ],
+    "top_features_leave_one_out": [
+      {
+        "feature": "holder_fraud_rate",
+        "value": 0.984,
+        "effect": 9.6008
+      },
+      {
+        "feature": "holder_prev_fraud",
+        "value": 4.111,
+        "effect": 3.4566
+      },
+      {
+        "feature": "V307",
+        "value": 0.044,
+        "effect": 2.098
+      },
+      {
+        "feature": "ProductCD",
+        "value": 6.0,
+        "effect": 0.578
+      },
+      {
+        "feature": "TransactionAmt",
+        "value": -1.434,
+        "effect": 0.4204
+      },
+      {
+        "feature": "holder_prev_count",
+        "value": 4.111,
+        "effect": -0.4164
+      },
+      {
+        "feature": "C2",
+        "value": -0.085,
+        "effect": 0.363
+      },
+      {
+        "feature": "card_fraud_rate",
+        "value": 0.126,
+        "effect": 0.3268
+      },
+      {
+        "feature": "id_33",
+        "value": 3.0,
+        "effect": 0.322
+      },
+      {
+        "feature": "id_02",
+        "value": -1.129,
+        "effect": 0.3168
+      }
+    ]
+  },
+  {
+    "TransactionID": 3407154,
+    "score": 7.845,
+    "probability": 0.9996,
+    "cardholder_history": {
+      "earlier_payments": 15,
+      "earlier_known_frauds": 15
+    },
+    "card_history": {
+      "earlier_payments": 31,
+      "earlier_known_frauds": 15
+    },
+    "feature_group_effect": {
+      "Fraud history of card / cardholder": 11.356,
+      "V columns (anonymous)": 0.352,
+      "Card and address columns": 0.169,
+      "Other": 0.11,
+      "Amount": -0.049,
+      "How often the card/address was seen": 0.048,
+      "Identity columns": 0.046,
+      "C columns (counts)": 0.006,
+      "D columns (time gaps)": 0.005
+    },
+    "top_features_shap": [
+      {
+        "feature": "holder_fraud_rate",
+        "value": 0.938,
+        "shap": 8.782
+      },
+      {
+        "feature": "holder_prev_fraud",
+        "value": 2.773,
+        "shap": 2.3548
+      },
+      {
+        "feature": "card_fraud_rate",
+        "value": 0.469,
+        "shap": 0.7668
+      },
+      {
+        "feature": "holder_prev_count",
+        "value": 2.773,
+        "shap": -0.7451
+      },
+      {
+        "feature": "V76",
+        "value": 4.558,
+        "shap": 0.1566
+      },
+      {
+        "feature": "V307",
+        "value": 0.085,
+        "shap": 0.152
+      },
+      {
+        "feature": "card_prev_fraud",
+        "value": 2.773,
+        "shap": 0.1354
+      },
+      {
+        "feature": "C9",
+        "value": 0.11,
+        "shap": 0.1347
+      },
+      {
+        "feature": "C13",
+        "value": -0.026,
+        "shap": -0.1223
+      },
+      {
+        "feature": "card1",
+        "value": -0.807,
+        "shap": 0.0994
+      }
+    ],
+    "top_features_leave_one_out": [
+      {
+        "feature": "holder_fraud_rate",
+        "value": 0.938,
+        "effect": 10.1477
+      },
+      {
+        "feature": "holder_prev_fraud",
+        "value": 2.773,
+        "effect": 3.319
+      },
+      {
+        "feature": "V307",
+        "value": 0.085,
+        "effect": 1.7233
+      },
+      {
+        "feature": "card_fraud_rate",
+        "value": 0.469,
+        "effect": 0.5883
+      },
+      {
+        "feature": "V280",
+        "value": 0.254,
+        "effect": 0.2475
+      },
+      {
+        "feature": "card_prev_count",
+        "value": 3.466,
+        "effect": 0.2474
+      },
+      {
+        "feature": "holder_prev_count",
+        "value": 2.773,
+        "effect": -0.2063
+      },
+      {
+        "feature": "card1",
+        "value": -0.807,
+        "effect": 0.1795
+      },
+      {
+        "feature": "V308",
+        "value": 0.054,
+        "effect": 0.1704
+      },
+      {
+        "feature": "V76",
+        "value": 4.558,
+        "effect": 0.1286
+      }
+    ]
+  },
+  {
+    "TransactionID": 3472452,
+    "score": 7.806,
+    "probability": 0.9996,
+    "cardholder_history": {
+      "earlier_payments": 10,
+      "earlier_known_frauds": 9
+    },
+    "card_history": {
+      "earlier_payments": 1775,
+      "earlier_known_frauds": 48
+    },
+    "feature_group_effect": {
+      "Fraud history of card / cardholder": 11.076,
+      "V columns (anonymous)": 0.501,
+      "Amount": 0.264,
+      "Other": 0.243,
+      "Card and address columns": -0.092,
+      "D columns (time gaps)": -0.066,
+      "C columns (counts)": 0.03,
+      "Identity columns": 0.027,
+      "How often the card/address was seen": 0.023
+    },
+    "top_features_shap": [
+      {
+        "feature": "holder_fraud_rate",
+        "value": 0.818,
+        "shap": 8.6521
+      },
+      {
+        "feature": "holder_prev_fraud",
+        "value": 2.303,
+        "shap": 2.9272
+      },
+      {
+        "feature": "holder_prev_count",
+        "value": 2.398,
+        "shap": -0.7488
+      },
+      {
+        "feature": "TransactionAmt",
+        "value": 1.533,
+        "shap": 0.264
+      },
+      {
+        "feature": "card_fraud_rate",
+        "value": 0.027,
+        "shap": 0.1619
+      },
+      {
+        "feature": "C11",
+        "value": -0.078,
+        "shap": 0.1436
+      },
+      {
+        "feature": "V133",
+        "value": 9.832,
+        "shap": 0.1287
+      },
+      {
+        "feature": "V100",
+        "value": 3.234,
+        "shap": -0.1266
+      },
+      {
+        "feature": "V294",
+        "value": 1.257,
+        "shap": 0.1219
+      },
+      {
+        "feature": "card_prev_fraud",
+        "value": 3.892,
+        "shap": 0.1195
+      }
+    ],
+    "top_features_leave_one_out": [
+      {
+        "feature": "holder_fraud_rate",
+        "value": 0.818,
+        "effect": 10.0572
+      },
+      {
+        "feature": "holder_prev_fraud",
+        "value": 2.303,
+        "effect": 3.9249
+      },
+      {
+        "feature": "V307",
+        "value": 3.568,
+        "effect": 2.5957
+      },
+      {
+        "feature": "V280",
+        "value": 3.581,
+        "effect": 0.4682
+      },
+      {
+        "feature": "V308",
+        "value": 6.273,
+        "effect": 0.3582
+      },
+      {
+        "feature": "TransactionAmt",
+        "value": 1.533,
+        "effect": 0.3232
+      },
+      {
+        "feature": "holder_prev_count",
+        "value": 2.398,
+        "effect": -0.2658
+      },
+      {
+        "feature": "C11",
+        "value": -0.078,
+        "effect": 0.1861
+      },
+      {
+        "feature": "V133",
+        "value": 9.832,
+        "effect": 0.1741
+      },
+      {
+        "feature": "hour",
+        "value": 20.0,
+        "effect": -0.1681
+      }
+    ]
+  },
+  {
+    "TransactionID": 3424893,
+    "score": 7.786,
+    "probability": 0.9996,
+    "cardholder_history": {
+      "earlier_payments": 7,
+      "earlier_known_frauds": 7
+    },
+    "card_history": {
+      "earlier_payments": 138,
+      "earlier_known_frauds": 7
+    },
+    "feature_group_effect": {
+      "Fraud history of card / cardholder": 10.731,
+      "V columns (anonymous)": 0.582,
+      "Amount": 0.375,
+      "Other": 0.165,
+      "C columns (counts)": 0.103,
+      "D columns (time gaps)": 0.083,
+      "Card and address columns": -0.063,
+      "Identity columns": 0.022,
+      "How often the card/address was seen": -0.013
+    },
+    "top_features_shap": [
+      {
+        "feature": "holder_fraud_rate",
+        "value": 0.875,
+        "shap": 8.3132
+      },
+      {
+        "feature": "holder_prev_fraud",
+        "value": 2.079,
+        "shap": 2.6641
+      },
+      {
+        "feature": "holder_prev_count",
+        "value": 2.079,
+        "shap": -0.6364
+      },
+      {
+        "feature": "TransactionAmt",
+        "value": 1.695,
+        "shap": 0.375
+      },
+      {
+        "feature": "card_fraud_rate",
+        "value": 0.05,
+        "shap": 0.2594
+      },
+      {
+        "feature": "card1",
+        "value": -1.669,
+        "shap": -0.2268
+      },
+      {
+        "feature": "C14",
+        "value": -0.087,
+        "shap": -0.1628
+      },
+      {
+        "feature": "V307",
+        "value": 1.763,
+        "shap": 0.1539
+      },
+      {
+        "feature": "card_prev_fraud",
+        "value": 2.079,
+        "shap": 0.1518
+      },
+      {
+        "feature": "D10",
+        "value": 3.088,
+        "shap": 0.145
+      }
+    ],
+    "top_features_leave_one_out": [
+      {
+        "feature": "holder_fraud_rate",
+        "value": 0.875,
+        "effect": 9.3153
+      },
+      {
+        "feature": "holder_prev_fraud",
+        "value": 2.079,
+        "effect": 3.3674
+      },
+      {
+        "feature": "V307",
+        "value": 1.763,
+        "effect": 2.3852
+      },
+      {
+        "feature": "card1",
+        "value": -1.669,
+        "effect": -0.496
+      },
+      {
+        "feature": "C14",
+        "value": -0.087,
+        "effect": -0.4447
+      },
+      {
+        "feature": "TransactionAmt",
+        "value": 1.695,
+        "effect": 0.4232
+      },
+      {
+        "feature": "M5",
+        "value": 3.0,
+        "effect": 0.2842
+      },
+      {
+        "feature": "card_fraud_rate",
+        "value": 0.05,
+        "effect": 0.2635
+      },
+      {
+        "feature": "card2",
+        "value": 0.959,
+        "effect": 0.2227
+      },
+      {
+        "feature": "V308",
+        "value": 0.463,
+        "effect": 0.2212
+      }
+    ]
+  },
+  {
+    "TransactionID": 3479440,
+    "score": 7.66,
+    "probability": 0.9995,
+    "cardholder_history": {
+      "earlier_payments": 0,
+      "earlier_known_frauds": 0
+    },
+    "card_history": {
+      "earlier_payments": 1114,
+      "earlier_known_frauds": 11
+    },
+    "feature_group_effect": {
+      "V columns (anonymous)": 7.085,
+      "C columns (counts)": 2.069,
+      "D columns (time gaps)": 0.813,
+      "Amount": 0.77,
+      "Fraud history of card / cardholder": 0.579,
+      "Other": 0.483,
+      "Identity columns": 0.111,
+      "Card and address columns": -0.077,
+      "How often the card/address was seen": 0.026
+    },
+    "top_features_shap": [
+      {
+        "feature": "V156",
+        "value": 8.272,
+        "shap": 1.0704
+      },
+      {
+        "feature": "V149",
+        "value": 8.302,
+        "shap": 0.9222
+      },
+      {
+        "feature": "V258",
+        "value": 1.864,
+        "shap": 0.7753
+      },
+      {
+        "feature": "TransactionAmt",
+        "value": 1.722,
+        "shap": 0.77
+      },
+      {
+        "feature": "holder_prev_count",
+        "value": 0.0,
+        "shap": 0.6685
+      },
+      {
+        "feature": "C13",
+        "value": -0.236,
+        "shap": 0.6241
+      },
+      {
+        "feature": "C14",
+        "value": -0.16,
+        "shap": 0.4866
+      },
+      {
+        "feature": "V187",
+        "value": 0.31,
+        "shap": 0.4395
+      },
+      {
+        "feature": "V277",
+        "value": 1.403,
+        "shap": 0.4347
+      },
+      {
+        "feature": "C4",
+        "value": -0.052,
+        "shap": 0.4263
+      }
+    ],
+    "top_features_leave_one_out": [
+      {
+        "feature": "V156",
+        "value": 8.272,
+        "effect": 1.1293
+      },
+      {
+        "feature": "V258",
+        "value": 1.864,
+        "effect": 0.9435
+      },
+      {
+        "feature": "TransactionAmt",
+        "value": 1.722,
+        "effect": 0.864
+      },
+      {
+        "feature": "C4",
+        "value": -0.052,
+        "effect": 0.7265
+      },
+      {
+        "feature": "V149",
+        "value": 8.302,
+        "effect": 0.6858
+      },
+      {
+        "feature": "V277",
+        "value": 1.403,
+        "effect": 0.6351
+      },
+      {
+        "feature": "V256",
+        "value": 3.98,
+        "effect": 0.4078
+      },
+      {
+        "feature": "ProductCD",
+        "value": 4.0,
+        "effect": 0.2948
+      },
+      {
+        "feature": "C11",
+        "value": -0.078,
+        "effect": 0.2909
+      },
+      {
+        "feature": "C14",
+        "value": -0.16,
+        "effect": 0.2884
+      }
+    ]
+  },
+  {
+    "TransactionID": 3427807,
+    "score": 7.633,
+    "probability": 0.9995,
+    "cardholder_history": {
+      "earlier_payments": 10,
+      "earlier_known_frauds": 9
+    },
+    "card_history": {
+      "earlier_payments": 1775,
+      "earlier_known_frauds": 48
+    },
+    "feature_group_effect": {
+      "Fraud history of card / cardholder": 10.812,
+      "V columns (anonymous)": 0.657,
+      "Amount": 0.298,
+      "Other": 0.165,
+      "Card and address columns": -0.163,
+      "C columns (counts)": -0.094,
+      "D columns (time gaps)": 0.067,
+      "How often the card/address was seen": 0.055,
+      "Identity columns": 0.035
+    },
+    "top_features_shap": [
+      {
+        "feature": "holder_fraud_rate",
+        "value": 0.818,
+        "shap": 8.6343
+      },
+      {
+        "feature": "holder_prev_fraud",
+        "value": 2.303,
+        "shap": 2.7326
+      },
+      {
+        "feature": "holder_prev_count",
+        "value": 2.398,
+        "shap": -0.7749
+      },
+      {
+        "feature": "TransactionAmt",
+        "value": 1.52,
+        "shap": 0.2983
+      },
+      {
+        "feature": "V307",
+        "value": 0.884,
+        "shap": 0.2
+      },
+      {
+        "feature": "card_fraud_rate",
+        "value": 0.027,
+        "shap": 0.1592
+      },
+      {
+        "feature": "M5",
+        "value": 3.0,
+        "shap": 0.1126
+      },
+      {
+        "feature": "V316",
+        "value": 0.72,
+        "shap": -0.1083
+      },
+      {
+        "feature": "dist1",
+        "value": -0.133,
+        "shap": -0.1076
+      },
+      {
+        "feature": "card_prev_fraud",
+        "value": 3.892,
+        "shap": 0.0957
+      }
+    ],
+    "top_features_leave_one_out": [
+      {
+        "feature": "holder_fraud_rate",
+        "value": 0.818,
+        "effect": 10.1512
+      },
+      {
+        "feature": "holder_prev_fraud",
+        "value": 2.303,
+        "effect": 3.5037
+      },
+      {
+        "feature": "V307",
+        "value": 0.884,
+        "effect": 3.4713
+      },
+      {
+        "feature": "TransactionAmt",
+        "value": 1.52,
+        "effect": 0.4745
+      },
+      {
+        "feature": "V308",
+        "value": 0.868,
+        "effect": 0.3182
+      },
+      {
+        "feature": "V280",
+        "value": 0.462,
+        "effect": 0.299
+      },
+      {
+        "feature": "M5",
+        "value": 3.0,
+        "effect": 0.2647
+      },
+      {
+        "feature": "holder_prev_count",
+        "value": 2.398,
+        "effect": -0.2324
+      },
+      {
+        "feature": "card1",
+        "value": -0.986,
+        "effect": -0.2206
+      },
+      {
+        "feature": "dist1",
+        "value": -0.133,
+        "effect": -0.2117
+      }
+    ]
+  },
+  {
+    "TransactionID": 3429330,
+    "score": 7.613,
+    "probability": 0.9995,
+    "cardholder_history": {
+      "earlier_payments": 9,
+      "earlier_known_frauds": 8
+    },
+    "card_history": {
+      "earlier_payments": 347,
+      "earlier_known_frauds": 8
+    },
+    "feature_group_effect": {
+      "Fraud history of card / cardholder": 11.298,
+      "Amount": 0.371,
+      "Card and address columns": -0.208,
+      "Other": 0.205,
+      "V columns (anonymous)": 0.135,
+      "C columns (counts)": 0.09,
+      "D columns (time gaps)": -0.087,
+      "Identity columns": 0.031,
+      "How often the card/address was seen": -0.023
+    },
+    "top_features_shap": [
+      {
+        "feature": "holder_fraud_rate",
+        "value": 0.8,
+        "shap": 8.7752
+      },
+      {
+        "feature": "holder_prev_fraud",
+        "value": 2.197,
+        "shap": 2.9182
+      },
+      {
+        "feature": "holder_prev_count",
+        "value": 2.303,
+        "shap": -0.7145
+      },
+      {
+        "feature": "TransactionAmt",
+        "value": 1.283,
+        "shap": 0.3713
+      },
+      {
+        "feature": "dist1",
+        "value": 0.74,
+        "shap": -0.1508
+      },
+      {
+        "feature": "card_prev_fraud",
+        "value": 2.197,
+        "shap": 0.1277
+      },
+      {
+        "feature": "card_fraud_rate",
+        "value": 0.023,
+        "shap": 0.116
+      },
+      {
+        "feature": "V307",
+        "value": 1.209,
+        "shap": 0.1066
+      },
+      {
+        "feature": "V314",
+        "value": 4.66,
+        "shap": -0.1
+      },
+      {
+        "feature": "V308",
+        "value": 2.423,
+        "shap": 0.0996
+      }
+    ],
+    "top_features_leave_one_out": [
+      {
+        "feature": "holder_fraud_rate",
+        "value": 0.8,
+        "effect": 10.3904
+      },
+      {
+        "feature": "holder_prev_fraud",
+        "value": 2.197,
+        "effect": 3.8596
+      },
+      {
+        "feature": "V307",
+        "value": 1.209,
+        "effect": 1.8787
+      },
+      {
+        "feature": "dist1",
+        "value": 0.74,
+        "effect": -0.3549
+      },
+      {
+        "feature": "V280",
+        "value": 0.877,
+        "effect": 0.3546
+      },
+      {
+        "feature": "TransactionAmt",
+        "value": 1.283,
+        "effect": 0.2513
+      },
+      {
+        "feature": "V308",
+        "value": 2.423,
+        "effect": 0.2032
+      },
+      {
+        "feature": "holder_prev_count",
+        "value": 2.303,
+        "effect": -0.1661
+      },
+      {
+        "feature": "D1",
+        "value": -0.345,
+        "effect": -0.1311
+      },
+      {
+        "feature": "card_count",
+        "value": -0.074,
+        "effect": -0.1295
+      }
+    ]
+  },
+  {
+    "TransactionID": 3438417,
+    "score": 7.579,
+    "probability": 0.9995,
+    "cardholder_history": {
+      "earlier_payments": 26,
+      "earlier_known_frauds": 25
+    },
+    "card_history": {
+      "earlier_payments": 127,
+      "earlier_known_frauds": 28
+    },
+    "feature_group_effect": {
+      "Fraud history of card / cardholder": 10.783,
+      "V columns (anonymous)": 0.518,
+      "Other": 0.369,
+      "Amount": -0.213,
+      "How often the card/address was seen": 0.212,
+      "D columns (time gaps)": -0.189,
+      "Card and address columns": 0.162,
+      "C columns (counts)": 0.102,
+      "Identity columns": 0.033
+    },
+    "top_features_shap": [
+      {
+        "feature": "holder_fraud_rate",
+        "value": 0.926,
+        "shap": 8.9584
+      },
+      {
+        "feature": "holder_prev_fraud",
+        "value": 3.258,
+        "shap": 2.2295
+      },
+      {
+        "feature": "holder_prev_count",
+        "value": 3.296,
+        "shap": -1.1473
+      },
+      {
+        "feature": "card_fraud_rate",
+        "value": 0.219,
+        "shap": 0.6451
+      },
+      {
+        "feature": "hour",
+        "value": 22.0,
+        "shap": 0.2903
+      },
+      {
+        "feature": "TransactionAmt",
+        "value": -1.052,
+        "shap": -0.2128
+      },
+      {
+        "feature": "V307",
+        "value": 0.052,
+        "shap": 0.1667
+      },
+      {
+        "feature": "addr1",
+        "value": 2.3,
+        "shap": 0.1489
+      },
+      {
+        "feature": "C11",
+        "value": -0.069,
+        "shap": 0.1312
+      },
+      {
+        "feature": "M5",
+        "value": 3.0,
+        "shap": 0.1215
+      }
+    ],
+    "top_features_leave_one_out": [
+      {
+        "feature": "holder_fraud_rate",
+        "value": 0.926,
+        "effect": 10.8488
+      },
+      {
+        "feature": "holder_prev_fraud",
+        "value": 3.258,
+        "effect": 3.1572
+      },
+      {
+        "feature": "V307",
+        "value": 0.052,
+        "effect": 1.7945
+      },
+      {
+        "feature": "card_fraud_rate",
+        "value": 0.219,
+        "effect": 0.7647
+      },
+      {
+        "feature": "addr1",
+        "value": 2.3,
+        "effect": 0.6584
+      },
+      {
+        "feature": "holder_prev_count",
+        "value": 3.296,
+        "effect": -0.4495
+      },
+      {
+        "feature": "V280",
+        "value": 0.254,
+        "effect": 0.3829
+      },
+      {
+        "feature": "M5",
+        "value": 3.0,
+        "effect": 0.2597
+      },
+      {
+        "feature": "V317",
+        "value": -0.052,
+        "effect": 0.2306
+      },
+      {
+        "feature": "M7",
+        "value": 2.0,
+        "effect": -0.1947
+      }
+    ]
+  },
+  {
+    "TransactionID": 3475993,
+    "score": 7.377,
+    "probability": 0.9994,
+    "cardholder_history": {
+      "earlier_payments": 30,
+      "earlier_known_frauds": 24
+    },
+    "card_history": {
+      "earlier_payments": 9651,
+      "earlier_known_frauds": 332
+    },
+    "feature_group_effect": {
+      "Fraud history of card / cardholder": 11.106,
+      "V columns (anonymous)": 0.503,
+      "Card and address columns": 0.271,
+      "D columns (time gaps)": -0.27,
+      "Amount": -0.266,
+      "Other": 0.213,
+      "C columns (counts)": -0.041,
+      "How often the card/address was seen": 0.032,
+      "Identity columns": 0.029
+    },
+    "top_features_shap": [
+      {
+        "feature": "holder_fraud_rate",
+        "value": 0.774,
+        "shap": 9.3486
+      },
+      {
+        "feature": "holder_prev_fraud",
+        "value": 3.219,
+        "shap": 2.5224
+      },
+      {
+        "feature": "holder_prev_count",
+        "value": 3.434,
+        "shap": -0.9393
+      },
+      {
+        "feature": "TransactionAmt",
+        "value": -1.052,
+        "shap": -0.2661
+      },
+      {
+        "feature": "C13",
+        "value": 0.308,
+        "shap": -0.2583
+      },
+      {
+        "feature": "card_fraud_rate",
+        "value": 0.034,
+        "shap": 0.2321
+      },
+      {
+        "feature": "V307",
+        "value": 0.6,
+        "shap": 0.2315
+      },
+      {
+        "feature": "V308",
+        "value": 0.86,
+        "shap": 0.1498
+      },
+      {
+        "feature": "D15",
+        "value": 2.081,
+        "shap": -0.1452
+      },
+      {
+        "feature": "M5",
+        "value": 3.0,
+        "shap": 0.1422
+      }
+    ],
+    "top_features_leave_one_out": [
+      {
+        "feature": "holder_fraud_rate",
+        "value": 0.774,
+        "effect": 11.4715
+      },
+      {
+        "feature": "holder_prev_fraud",
+        "value": 3.219,
+        "effect": 3.7996
+      },
+      {
+        "feature": "V307",
+        "value": 0.6,
+        "effect": 2.8851
+      },
+      {
+        "feature": "TransactionAmt",
+        "value": -1.052,
+        "effect": -0.4422
+      },
+      {
+        "feature": "M5",
+        "value": 3.0,
+        "effect": 0.3822
+      },
+      {
+        "feature": "V280",
+        "value": 2.333,
+        "effect": 0.3248
+      },
+      {
+        "feature": "V308",
+        "value": 0.86,
+        "effect": 0.2897
+      },
+      {
+        "feature": "D1",
+        "value": 0.282,
+        "effect": 0.265
+      },
+      {
+        "feature": "card1_count",
+        "value": 1.476,
+        "effect": -0.2388
+      },
+      {
+        "feature": "card_fraud_rate",
+        "value": 0.034,
+        "effect": 0.222
+      }
+    ]
+  },
+  {
+    "TransactionID": 3429249,
+    "score": 7.365,
+    "probability": 0.9994,
+    "cardholder_history": {
+      "earlier_payments": 54,
+      "earlier_known_frauds": 48
+    },
+    "card_history": {
+      "earlier_payments": 4768,
+      "earlier_known_frauds": 106
+    },
+    "feature_group_effect": {
+      "Fraud history of card / cardholder": 10.579,
+      "V columns (anonymous)": 0.964,
+      "Card and address columns": 0.273,
+      "D columns (time gaps)": -0.262,
+      "Amount": -0.232,
+      "Other": 0.183,
+      "How often the card/address was seen": 0.107,
+      "C columns (counts)": -0.098,
+      "Identity columns": 0.049
+    },
+    "top_features_shap": [
+      {
+        "feature": "holder_fraud_rate",
+        "value": 0.873,
+        "shap": 8.9694
+      },
+      {
+        "feature": "holder_prev_fraud",
+        "value": 3.892,
+        "shap": 2.4452
+      },
+      {
+        "feature": "holder_prev_count",
+        "value": 4.007,
+        "shap": -1.0403
+      },
+      {
+        "feature": "V308",
+        "value": 1.258,
+        "shap": 0.2388
+      },
+      {
+        "feature": "TransactionAmt",
+        "value": -1.052,
+        "shap": -0.232
+      },
+      {
+        "feature": "V307",
+        "value": 2.575,
+        "shap": 0.2124
+      },
+      {
+        "feature": "card_fraud_rate",
+        "value": 0.022,
+        "shap": 0.1769
+      },
+      {
+        "feature": "C13",
+        "value": 0.003,
+        "shap": -0.1559
+      },
+      {
+        "feature": "V105",
+        "value": 3.453,
+        "shap": 0.151
+      },
+      {
+        "feature": "V296",
+        "value": 22.215,
+        "shap": 0.1505
+      }
+    ],
+    "top_features_leave_one_out": [
+      {
+        "feature": "holder_fraud_rate",
+        "value": 0.873,
+        "effect": 10.3525
+      },
+      {
+        "feature": "holder_prev_fraud",
+        "value": 3.892,
+        "effect": 3.6458
+      },
+      {
+        "feature": "V307",
+        "value": 2.575,
+        "effect": 2.1155
+      },
+      {
+        "feature": "V308",
+        "value": 1.258,
+        "effect": 0.6827
+      },
+      {
+        "feature": "holder_prev_count",
+        "value": 4.007,
+        "effect": -0.4615
+      },
+      {
+        "feature": "card_fraud_rate",
+        "value": 0.022,
+        "effect": 0.2936
+      },
+      {
+        "feature": "dayofweek",
+        "value": 8.0,
+        "effect": -0.289
+      },
+      {
+        "feature": "V280",
+        "value": 1.293,
+        "effect": 0.2611
+      },
+      {
+        "feature": "TransactionAmt",
+        "value": -1.052,
+        "effect": -0.2441
+      },
+      {
+        "feature": "D15",
+        "value": 1.87,
+        "effect": -0.2332
+      }
+    ]
+  },
+  {
+    "TransactionID": 3435413,
+    "score": 7.333,
+    "probability": 0.9993,
+    "cardholder_history": {
+      "earlier_payments": 0,
+      "earlier_known_frauds": 0
+    },
+    "card_history": {
+      "earlier_payments": 809,
+      "earlier_known_frauds": 146
+    },
+    "feature_group_effect": {
+      "V columns (anonymous)": 5.008,
+      "C columns (counts)": 3.294,
+      "Fraud history of card / cardholder": 1.516,
+      "D columns (time gaps)": 0.63,
+      "Other": 0.556,
+      "Card and address columns": 0.319,
+      "Identity columns": 0.175,
+      "How often the card/address was seen": 0.14,
+      "Amount": -0.105
+    },
+    "top_features_shap": [
+      {
+        "feature": "V258",
+        "value": 5.744,
+        "shap": 1.4246
+      },
+      {
+        "feature": "C1",
+        "value": 0.652,
+        "shap": 1.3806
+      },
+      {
+        "feature": "V45",
+        "value": 17.703,
+        "shap": 1.0268
+      },
+      {
+        "feature": "holder_prev_count",
+        "value": 0.0,
+        "shap": 0.7693
+      },
+      {
+        "feature": "card_fraud_rate",
+        "value": 0.18,
+        "shap": 0.628
+      },
+      {
+        "feature": "C11",
+        "value": 0.666,
+        "shap": 0.4431
+      },
+      {
+        "feature": "C4",
+        "value": 0.432,
+        "shap": 0.3972
+      },
+      {
+        "feature": "C10",
+        "value": 0.239,
+        "shap": 0.2665
+      },
+      {
+        "feature": "C12",
+        "value": 0.758,
+        "shap": 0.2628
+      },
+      {
+        "feature": "card_prev_fraud",
+        "value": 4.99,
+        "shap": 0.2053
+      }
+    ],
+    "top_features_leave_one_out": [
+      {
+        "feature": "C1",
+        "value": 0.652,
+        "effect": 1.748
+      },
+      {
+        "feature": "C11",
+        "value": 0.666,
+        "effect": 0.8133
+      },
+      {
+        "feature": "holder_prev_count",
+        "value": 0.0,
+        "effect": 0.7671
+      },
+      {
+        "feature": "V258",
+        "value": 5.744,
+        "effect": 0.6895
+      },
+      {
+        "feature": "V40",
+        "value": 6.513,
+        "effect": 0.6162
+      },
+      {
+        "feature": "V45",
+        "value": 17.703,
+        "effect": 0.562
+      },
+      {
+        "feature": "C4",
+        "value": 0.432,
+        "effect": 0.5018
+      },
+      {
+        "feature": "C10",
+        "value": 0.239,
+        "effect": 0.492
+      },
+      {
+        "feature": "C9",
+        "value": -0.261,
+        "effect": 0.4916
+      },
+      {
+        "feature": "card_fraud_rate",
+        "value": 0.18,
+        "effect": 0.4166
+      }
+    ]
+  },
+  {
+    "TransactionID": 3456238,
+    "score": 7.317,
+    "probability": 0.9993,
+    "cardholder_history": {
+      "earlier_payments": 12,
+      "earlier_known_frauds": 12
+    },
+    "card_history": {
+      "earlier_payments": 154,
+      "earlier_known_frauds": 12
+    },
+    "feature_group_effect": {
+      "Fraud history of card / cardholder": 11.06,
+      "Amount": 0.285,
+      "V columns (anonymous)": 0.272,
+      "D columns (time gaps)": -0.171,
+      "C columns (counts)": -0.117,
+      "Card and address columns": 0.112,
+      "Other": 0.075,
+      "How often the card/address was seen": -0.015,
+      "Identity columns": 0.014
+    },
+    "top_features_shap": [
+      {
+        "feature": "holder_fraud_rate",
+        "value": 0.923,
+        "shap": 9.023
+      },
+      {
+        "feature": "holder_prev_fraud",
+        "value": 2.565,
+        "shap": 2.3009
+      },
+      {
+        "feature": "holder_prev_count",
+        "value": 2.565,
+        "shap": -0.7051
+      },
+      {
+        "feature": "card_fraud_rate",
+        "value": 0.077,
+        "shap": 0.2895
+      },
+      {
+        "feature": "TransactionAmt",
+        "value": 1.199,
+        "shap": 0.2852
+      },
+      {
+        "feature": "V130",
+        "value": 4.899,
+        "shap": -0.1917
+      },
+      {
+        "feature": "V285",
+        "value": 0.929,
+        "shap": 0.153
+      },
+      {
+        "feature": "V296",
+        "value": 2.94,
+        "shap": 0.1518
+      },
+      {
+        "feature": "V105",
+        "value": 3.453,
+        "shap": 0.1495
+      },
+      {
+        "feature": "card_prev_fraud",
+        "value": 2.565,
+        "shap": 0.1355
+      }
+    ],
+    "top_features_leave_one_out": [
+      {
+        "feature": "holder_fraud_rate",
+        "value": 0.923,
+        "effect": 10.4477
+      },
+      {
+        "feature": "holder_prev_fraud",
+        "value": 2.565,
+        "effect": 3.3245
+      },
+      {
+        "feature": "V307",
+        "value": 1.165,
+        "effect": 1.843
+      },
+      {
+        "feature": "V285",
+        "value": 0.929,
+        "effect": 0.6597
+      },
+      {
+        "feature": "card_fraud_rate",
+        "value": 0.077,
+        "effect": 0.3847
+      },
+      {
+        "feature": "V310",
+        "value": 4.044,
+        "effect": 0.3446
+      },
+      {
+        "feature": "V308",
+        "value": 1.866,
+        "effect": 0.2987
+      },
+      {
+        "feature": "holder_prev_count",
+        "value": 2.565,
+        "effect": -0.2902
+      },
+      {
+        "feature": "V312",
+        "value": 5.432,
+        "effect": 0.221
+      },
+      {
+        "feature": "V62",
+        "value": -2.042,
+        "effect": -0.2017
+      }
+    ]
+  },
+  {
+    "TransactionID": 3464854,
+    "score": 7.281,
+    "probability": 0.9993,
+    "cardholder_history": {
+      "earlier_payments": 10,
+      "earlier_known_frauds": 9
+    },
+    "card_history": {
+      "earlier_payments": 1775,
+      "earlier_known_frauds": 48
+    },
+    "feature_group_effect": {
+      "Fraud history of card / cardholder": 11.134,
+      "V columns (anonymous)": 0.529,
+      "C columns (counts)": -0.185,
+      "Card and address columns": -0.184,
+      "Amount": 0.17,
+      "D columns (time gaps)": -0.099,
+      "How often the card/address was seen": 0.05,
+      "Identity columns": 0.042,
+      "Other": 0.024
+    },
+    "top_features_shap": [
+      {
+        "feature": "holder_fraud_rate",
+        "value": 0.818,
+        "shap": 8.7991
+      },
+      {
+        "feature": "holder_prev_fraud",
+        "value": 2.303,
+        "shap": 2.96
+      },
+      {
+        "feature": "holder_prev_count",
+        "value": 2.398,
+        "shap": -0.8015
+      },
+      {
+        "feature": "TransactionAmt",
+        "value": 0.619,
+        "shap": 0.1705
+      },
+      {
+        "feature": "card_fraud_rate",
+        "value": 0.027,
+        "shap": 0.1546
+      },
+      {
+        "feature": "V314",
+        "value": 5.714,
+        "shap": -0.1453
+      },
+      {
+        "feature": "V307",
+        "value": 1.776,
+        "shap": 0.1342
+      },
+      {
+        "feature": "C13",
+        "value": -0.178,
+        "shap": -0.1289
+      },
+      {
+        "feature": "dist1",
+        "value": -0.133,
+        "shap": -0.1269
+      },
+      {
+        "feature": "V102",
+        "value": 4.091,
+        "shap": 0.1251
+      }
+    ],
+    "top_features_leave_one_out": [
+      {
+        "feature": "holder_fraud_rate",
+        "value": 0.818,
+        "effect": 10.4824
+      },
+      {
+        "feature": "holder_prev_fraud",
+        "value": 2.303,
+        "effect": 3.9583
+      },
+      {
+        "feature": "V307",
+        "value": 1.776,
+        "effect": 2.6571
+      },
+      {
+        "feature": "holder_prev_count",
+        "value": 2.398,
+        "effect": -0.3799
+      },
+      {
+        "feature": "V308",
+        "value": 1.949,
+        "effect": 0.3003
+      },
+      {
+        "feature": "V280",
+        "value": 1.085,
+        "effect": 0.299
+      },
+      {
+        "feature": "card1",
+        "value": -0.986,
+        "effect": -0.2838
+      },
+      {
+        "feature": "C13",
+        "value": -0.178,
+        "effect": -0.2621
+      },
+      {
+        "feature": "dist1",
+        "value": -0.133,
+        "effect": -0.1912
+      },
+      {
+        "feature": "hour",
+        "value": 18.0,
+        "effect": -0.1705
+      }
+    ]
+  },
+  {
+    "TransactionID": 3487669,
+    "score": 7.211,
+    "probability": 0.9993,
+    "cardholder_history": {
+      "earlier_payments": 12,
+      "earlier_known_frauds": 11
+    },
+    "card_history": {
+      "earlier_payments": 1920,
+      "earlier_known_frauds": 124
+    },
+    "feature_group_effect": {
+      "Fraud history of card / cardholder": 10.907,
+      "Identity columns": 0.34,
+      "Amount": -0.276,
+      "D columns (time gaps)": 0.162,
+      "Other": 0.088,
+      "C columns (counts)": 0.079,
+      "V columns (anonymous)": 0.055,
+      "Card and address columns": 0.029,
+      "How often the card/address was seen": 0.025
+    },
+    "top_features_shap": [
+      {
+        "feature": "holder_fraud_rate",
+        "value": 0.846,
+        "shap": 8.3441
+      },
+      {
+        "feature": "holder_prev_fraud",
+        "value": 2.485,
+        "shap": 2.8037
+      },
+      {
+        "feature": "holder_prev_count",
+        "value": 2.565,
+        "shap": -0.7756
+      },
+      {
+        "feature": "card_fraud_rate",
+        "value": 0.065,
+        "shap": 0.3677
+      },
+      {
+        "feature": "id_20",
+        "value": -2.382,
+        "shap": 0.3396
+      },
+      {
+        "feature": "TransactionAmt",
+        "value": -1.126,
+        "shap": -0.2757
+      },
+      {
+        "feature": "ProductCD",
+        "value": 6.0,
+        "shap": 0.2123
+      },
+      {
+        "feature": "V307",
+        "value": 0.334,
+        "shap": 0.1902
+      },
+      {
+        "feature": "V296",
+        "value": 3.711,
+        "shap": 0.1794
+      },
+      {
+        "feature": "V277",
+        "value": 1.015,
+        "shap": 0.176
+      }
+    ],
+    "top_features_leave_one_out": [
+      {
+        "feature": "holder_fraud_rate",
+        "value": 0.846,
+        "effect": 8.8582
+      },
+      {
+        "feature": "holder_prev_fraud",
+        "value": 2.485,
+        "effect": 3.5004
+      },
+      {
+        "feature": "V307",
+        "value": 0.334,
+        "effect": 1.9996
+      },
+      {
+        "feature": "id_20",
+        "value": -2.382,
+        "effect": 1.3039
+      },
+      {
+        "feature": "V308",
+        "value": 0.266,
+        "effect": 0.5214
+      },
+      {
+        "feature": "id_33",
+        "value": 2.0,
+        "effect": 0.3502
+      },
+      {
+        "feature": "card_fraud_rate",
+        "value": 0.065,
+        "effect": 0.2896
+      },
+      {
+        "feature": "id_02",
+        "value": -1.687,
+        "effect": 0.2892
+      },
+      {
+        "feature": "holder_prev_count",
+        "value": 2.565,
+        "effect": -0.2567
+      },
+      {
+        "feature": "V280",
+        "value": 0.877,
+        "effect": 0.2087
+      }
+    ]
+  },
+  {
+    "TransactionID": 3468141,
+    "score": 7.09,
+    "probability": 0.9992,
+    "cardholder_history": {
+      "earlier_payments": 4,
+      "earlier_known_frauds": 4
+    },
+    "card_history": {
+      "earlier_payments": 1775,
+      "earlier_known_frauds": 48
+    },
+    "feature_group_effect": {
+      "Fraud history of card / cardholder": 11.026,
+      "D columns (time gaps)": -0.269,
+      "V columns (anonymous)": 0.234,
+      "Amount": 0.134,
+      "C columns (counts)": 0.121,
+      "How often the card/address was seen": 0.051,
+      "Card and address columns": -0.032,
+      "Identity columns": 0.026,
+      "Other": -0.002
+    },
+    "top_features_shap": [
+      {
+        "feature": "holder_fraud_rate",
+        "value": 0.8,
+        "shap": 8.6175
+      },
+      {
+        "feature": "holder_prev_fraud",
+        "value": 1.609,
+        "shap": 2.5233
+      },
+      {
+        "feature": "holder_prev_count",
+        "value": 1.609,
+        "shap": -0.525
+      },
+      {
+        "feature": "card_fraud_rate",
+        "value": 0.027,
+        "shap": 0.2404
+      },
+      {
+        "feature": "V105",
+        "value": 3.453,
+        "shap": 0.1757
+      },
+      {
+        "feature": "D10",
+        "value": 2.637,
+        "shap": -0.1459
+      },
+      {
+        "feature": "TransactionAmt",
+        "value": 0.268,
+        "shap": 0.1339
+      },
+      {
+        "feature": "card_prev_fraud",
+        "value": 3.892,
+        "shap": 0.1298
+      },
+      {
+        "feature": "V296",
+        "value": 2.94,
+        "shap": 0.1293
+      },
+      {
+        "feature": "V308",
+        "value": 0.499,
+        "shap": 0.1252
+      }
+    ],
+    "top_features_leave_one_out": [
+      {
+        "feature": "holder_fraud_rate",
+        "value": 0.8,
+        "effect": 9.8228
+      },
+      {
+        "feature": "holder_prev_fraud",
+        "value": 1.609,
+        "effect": 3.1857
+      },
+      {
+        "feature": "V307",
+        "value": 0.347,
+        "effect": 1.7514
+      },
+      {
+        "feature": "card_fraud_rate",
+        "value": 0.027,
+        "effect": 0.3722
+      },
+      {
+        "feature": "V308",
+        "value": 0.499,
+        "effect": 0.3333
+      },
+      {
+        "feature": "D10",
+        "value": 2.637,
+        "effect": -0.2818
+      },
+      {
+        "feature": "V105",
+        "value": 3.453,
+        "effect": 0.2473
+      },
+      {
+        "feature": "V280",
+        "value": 0.67,
+        "effect": 0.2426
+      },
+      {
+        "feature": "M3",
+        "value": 3.0,
+        "effect": -0.2318
+      },
+      {
+        "feature": "hour",
+        "value": 3.0,
+        "effect": -0.2081
+      }
+    ]
+  },
+  {
+    "TransactionID": 3468786,
+    "score": 7.057,
+    "probability": 0.9991,
+    "cardholder_history": {
+      "earlier_payments": 10,
+      "earlier_known_frauds": 9
+    },
+    "card_history": {
+      "earlier_payments": 1775,
+      "earlier_known_frauds": 48
+    },
+    "feature_group_effect": {
+      "Fraud history of card / cardholder": 10.813,
+      "V columns (anonymous)": 0.533,
+      "D columns (time gaps)": -0.2,
+      "Other": 0.153,
+      "Card and address columns": -0.132,
+      "Amount": 0.085,
+      "C columns (counts)": -0.043,
+      "Identity columns": 0.036,
+      "How often the card/address was seen": 0.011
+    },
+    "top_features_shap": [
+      {
+        "feature": "holder_fraud_rate",
+        "value": 0.818,
+        "shap": 8.6991
+      },
+      {
+        "feature": "holder_prev_fraud",
+        "value": 2.303,
+        "shap": 2.7418
+      },
+      {
+        "feature": "holder_prev_count",
+        "value": 2.398,
+        "shap": -0.8434
+      },
+      {
+        "feature": "card_fraud_rate",
+        "value": 0.027,
+        "shap": 0.1903
+      },
+      {
+        "feature": "V307",
+        "value": 2.811,
+        "shap": 0.1694
+      },
+      {
+        "feature": "V308",
+        "value": 4.638,
+        "shap": 0.1536
+      },
+      {
+        "feature": "dist1",
+        "value": -0.133,
+        "shap": -0.1506
+      },
+      {
+        "feature": "V312",
+        "value": 4.782,
+        "shap": 0.1294
+      },
+      {
+        "feature": "V314",
+        "value": 5.714,
+        "shap": -0.1288
+      },
+      {
+        "feature": "V294",
+        "value": 0.984,
+        "shap": 0.128
+      }
+    ],
+    "top_features_leave_one_out": [
+      {
+        "feature": "holder_fraud_rate",
+        "value": 0.818,
+        "effect": 10.2299
+      },
+      {
+        "feature": "holder_prev_fraud",
+        "value": 2.303,
+        "effect": 3.5808
+      },
+      {
+        "feature": "V307",
+        "value": 2.811,
+        "effect": 2.6045
+      },
+      {
+        "feature": "V280",
+        "value": 2.749,
+        "effect": 0.5825
+      },
+      {
+        "feature": "holder_prev_count",
+        "value": 2.398,
+        "effect": -0.4914
+      },
+      {
+        "feature": "V308",
+        "value": 4.638,
+        "effect": 0.4682
+      },
+      {
+        "feature": "card_fraud_rate",
+        "value": 0.027,
+        "effect": 0.2683
+      },
+      {
+        "feature": "M3",
+        "value": 3.0,
+        "effect": 0.1815
+      },
+      {
+        "feature": "C13",
+        "value": -0.178,
+        "effect": -0.1789
+      },
+      {
+        "feature": "V312",
+        "value": 4.782,
+        "effect": 0.1753
+      }
+    ]
+  },
+  {
+    "TransactionID": 3435838,
+    "score": 6.92,
+    "probability": 0.999,
+    "cardholder_history": {
+      "earlier_payments": 2,
+      "earlier_known_frauds": 2
+    },
+    "card_history": {
+      "earlier_payments": 131,
+      "earlier_known_frauds": 8
+    },
+    "feature_group_effect": {
+      "Fraud history of card / cardholder": 10.018,
+      "V columns (anonymous)": 0.907,
+      "Other": 0.438,
+      "C columns (counts)": -0.193,
+      "D columns (time gaps)": -0.177,
+      "How often the card/address was seen": 0.117,
+      "Identity columns": 0.062,
+      "Card and address columns": -0.037,
+      "Amount": -0.017
+    },
+    "top_features_shap": [
+      {
+        "feature": "holder_fraud_rate",
+        "value": 0.667,
+        "shap": 7.5338
+      },
+      {
+        "feature": "holder_prev_fraud",
+        "value": 1.099,
+        "shap": 2.4446
+      },
+      {
+        "feature": "holder_prev_count",
+        "value": 1.099,
+        "shap": -0.4157
+      },
+      {
+        "feature": "card_fraud_rate",
+        "value": 0.061,
+        "shap": 0.2817
+      },
+      {
+        "feature": "V307",
+        "value": 0.78,
+        "shap": 0.1379
+      },
+      {
+        "feature": "V105",
+        "value": 4.655,
+        "shap": 0.1318
+      },
+      {
+        "feature": "V308",
+        "value": 0.669,
+        "shap": 0.1311
+      },
+      {
+        "feature": "card_prev_fraud",
+        "value": 2.197,
+        "shap": 0.1301
+      },
+      {
+        "feature": "V296",
+        "value": 4.482,
+        "shap": 0.1294
+      },
+      {
+        "feature": "hour",
+        "value": 19.0,
+        "shap": 0.129
+      }
+    ],
+    "top_features_leave_one_out": [
+      {
+        "feature": "holder_fraud_rate",
+        "value": 0.667,
+        "effect": 8.4412
+      },
+      {
+        "feature": "holder_prev_fraud",
+        "value": 1.099,
+        "effect": 3.0232
+      },
+      {
+        "feature": "V307",
+        "value": 0.78,
+        "effect": 2.3818
+      },
+      {
+        "feature": "V308",
+        "value": 0.669,
+        "effect": 0.3475
+      },
+      {
+        "feature": "card_fraud_rate",
+        "value": 0.061,
+        "effect": 0.3011
+      },
+      {
+        "feature": "TransactionAmt",
+        "value": 2.07,
+        "effect": -0.3006
+      },
+      {
+        "feature": "card2",
+        "value": 0.812,
+        "effect": 0.2427
+      },
+      {
+        "feature": "V280",
+        "value": 0.462,
+        "effect": 0.2426
+      },
+      {
+        "feature": "card_prev_count",
+        "value": 4.883,
+        "effect": 0.1632
+      },
+      {
+        "feature": "addr1",
+        "value": 0.475,
+        "effect": -0.1573
+      }
+    ]
+  },
+  {
+    "TransactionID": 3436924,
+    "score": 6.893,
+    "probability": 0.999,
+    "cardholder_history": {
+      "earlier_payments": 2,
+      "earlier_known_frauds": 2
+    },
+    "card_history": {
+      "earlier_payments": 131,
+      "earlier_known_frauds": 8
+    },
+    "feature_group_effect": {
+      "Fraud history of card / cardholder": 10.455,
+      "V columns (anonymous)": 0.515,
+      "Other": 0.332,
+      "D columns (time gaps)": -0.287,
+      "C columns (counts)": -0.22,
+      "Amount": 0.168,
+      "How often the card/address was seen": 0.116,
+      "Identity columns": 0.057,
+      "Card and address columns": -0.043
+    },
+    "top_features_shap": [
+      {
+        "feature": "holder_fraud_rate",
+        "value": 0.667,
+        "shap": 7.9055
+      },
+      {
+        "feature": "holder_prev_fraud",
+        "value": 1.099,
+        "shap": 2.543
+      },
+      {
+        "feature": "holder_prev_count",
+        "value": 1.099,
+        "shap": -0.4213
+      },
+      {
+        "feature": "card_fraud_rate",
+        "value": 0.061,
+        "shap": 0.2949
+      },
+      {
+        "feature": "TransactionAmt",
+        "value": 2.017,
+        "shap": 0.1683
+      },
+      {
+        "feature": "V296",
+        "value": 6.024,
+        "shap": 0.1639
+      },
+      {
+        "feature": "V307",
+        "value": 1.829,
+        "shap": 0.1575
+      },
+      {
+        "feature": "M5",
+        "value": 3.0,
+        "shap": 0.1293
+      },
+      {
+        "feature": "dist1",
+        "value": -0.034,
+        "shap": -0.1284
+      },
+      {
+        "feature": "card_prev_fraud",
+        "value": 2.197,
+        "shap": 0.1225
+      }
+    ],
+    "top_features_leave_one_out": [
+      {
+        "feature": "holder_fraud_rate",
+        "value": 0.667,
+        "effect": 9.1924
+      },
+      {
+        "feature": "holder_prev_fraud",
+        "value": 1.099,
+        "effect": 3.2997
+      },
+      {
+        "feature": "V307",
+        "value": 1.829,
+        "effect": 2.4268
+      },
+      {
+        "feature": "M5",
+        "value": 3.0,
+        "effect": 0.2578
+      },
+      {
+        "feature": "V308",
+        "value": 3.306,
+        "effect": 0.2492
+      },
+      {
+        "feature": "V280",
+        "value": 1.085,
+        "effect": 0.2426
+      },
+      {
+        "feature": "dist1",
+        "value": -0.034,
+        "effect": -0.2119
+      },
+      {
+        "feature": "holder_prev_count",
+        "value": 1.099,
+        "effect": -0.199
+      },
+      {
+        "feature": "card_prev_fraud",
+        "value": 2.197,
+        "effect": -0.1777
+      },
+      {
+        "feature": "card2",
+        "value": 0.812,
+        "effect": 0.1743
+      }
+    ]
+  },
+  {
+    "TransactionID": 3481917,
+    "score": 6.805,
+    "probability": 0.9989,
+    "cardholder_history": {
+      "earlier_payments": 5,
+      "earlier_known_frauds": 5
+    },
+    "card_history": {
+      "earlier_payments": 354,
+      "earlier_known_frauds": 24
+    },
+    "feature_group_effect": {
+      "Fraud history of card / cardholder": 10.901,
+      "Amount": 0.3,
+      "C columns (counts)": -0.191,
+      "V columns (anonymous)": -0.082,
+      "How often the card/address was seen": 0.064,
+      "D columns (time gaps)": -0.034,
+      "Identity columns": 0.026,
+      "Other": 0.025,
+      "Card and address columns": -0.006
+    },
+    "top_features_shap": [
+      {
+        "feature": "holder_fraud_rate",
+        "value": 0.833,
+        "shap": 8.437
+      },
+      {
+        "feature": "holder_prev_fraud",
+        "value": 1.792,
+        "shap": 2.6291
+      },
+      {
+        "feature": "holder_prev_count",
+        "value": 1.792,
+        "shap": -0.6252
+      },
+      {
+        "feature": "card_fraud_rate",
+        "value": 0.068,
+        "shap": 0.3255
+      },
+      {
+        "feature": "TransactionAmt",
+        "value": 0.746,
+        "shap": 0.3003
+      },
+      {
+        "feature": "V70",
+        "value": 1.244,
+        "shap": -0.1201
+      },
+      {
+        "feature": "C14",
+        "value": -0.087,
+        "shap": -0.1133
+      },
+      {
+        "feature": "V307",
+        "value": 0.02,
+        "shap": 0.1084
+      },
+      {
+        "feature": "C13",
+        "value": 0.119,
+        "shap": -0.1014
+      },
+      {
+        "feature": "D15",
+        "value": 2.092,
+        "shap": -0.0923
+      }
+    ],
+    "top_features_leave_one_out": [
+      {
+        "feature": "holder_fraud_rate",
+        "value": 0.833,
+        "effect": 9.3571
+      },
+      {
+        "feature": "holder_prev_fraud",
+        "value": 1.792,
+        "effect": 2.9678
+      },
+      {
+        "feature": "V307",
+        "value": 0.02,
+        "effect": 1.5929
+      },
+      {
+        "feature": "card_fraud_rate",
+        "value": 0.068,
+        "effect": 0.5353
+      },
+      {
+        "feature": "holder_prev_count",
+        "value": 1.792,
+        "effect": -0.4608
+      },
+      {
+        "feature": "V308",
+        "value": 0.092,
+        "effect": 0.3079
+      },
+      {
+        "feature": "D1",
+        "value": 0.814,
+        "effect": 0.3055
+      },
+      {
+        "feature": "card1",
+        "value": 0.896,
+        "effect": -0.2153
+      },
+      {
+        "feature": "V128",
+        "value": 0.206,
+        "effect": 0.1868
+      },
+      {
+        "feature": "V280",
+        "value": 0.046,
+        "effect": 0.1353
+      }
+    ]
+  },
+  {
+    "TransactionID": 3445770,
+    "score": 6.596,
+    "probability": 0.9986,
+    "cardholder_history": {
+      "earlier_payments": 0,
+      "earlier_known_frauds": 0
+    },
+    "card_history": {
+      "earlier_payments": 1,
+      "earlier_known_frauds": 1
+    },
+    "feature_group_effect": {
+      "V columns (anonymous)": 4.853,
+      "C columns (counts)": 2.938,
+      "Fraud history of card / cardholder": 1.564,
+      "D columns (time gaps)": 0.785,
+      "Other": 0.458,
+      "How often the card/address was seen": 0.143,
+      "Amount": -0.126,
+      "Card and address columns": 0.109,
+      "Identity columns": 0.071
+    },
+    "top_features_shap": [
+      {
+        "feature": "V258",
+        "value": 32.905,
+        "shap": 1.5819
+      },
+      {
+        "feature": "C1",
+        "value": 0.078,
+        "shap": 1.1659
+      },
+      {
+        "feature": "V45",
+        "value": 9.593,
+        "shap": 0.9866
+      },
+      {
+        "feature": "card_fraud_rate",
+        "value": 0.5,
+        "shap": 0.7683
+      },
+      {
+        "feature": "holder_prev_count",
+        "value": 0.0,
+        "shap": 0.6942
+      },
+      {
+        "feature": "C13",
+        "value": -0.229,
+        "shap": 0.5337
+      },
+      {
+        "feature": "V187",
+        "value": 0.488,
+        "shap": 0.3868
+      },
+      {
+        "feature": "C4",
+        "value": 0.012,
+        "shap": 0.3845
+      },
+      {
+        "feature": "V257",
+        "value": 25.708,
+        "shap": 0.3422
+      },
+      {
+        "feature": "V87",
+        "value": 12.722,
+        "shap": 0.3165
+      }
+    ],
+    "top_features_leave_one_out": [
+      {
+        "feature": "C1",
+        "value": 0.078,
+        "effect": 1.3697
+      },
+      {
+        "feature": "V258",
+        "value": 32.905,
+        "effect": 0.9395
+      },
+      {
+        "feature": "V45",
+        "value": 9.593,
+        "effect": 0.7303
+      },
+      {
+        "feature": "V40",
+        "value": 1.972,
+        "effect": 0.6162
+      },
+      {
+        "feature": "holder_prev_count",
+        "value": 0.0,
+        "effect": 0.5664
+      },
+      {
+        "feature": "V220",
+        "value": 35.336,
+        "effect": -0.3357
+      },
+      {
+        "feature": "C11",
+        "value": -0.06,
+        "effect": 0.3185
+      },
+      {
+        "feature": "card2",
+        "value": 1.22,
+        "effect": -0.2958
+      },
+      {
+        "feature": "V187",
+        "value": 0.488,
+        "effect": 0.2872
+      },
+      {
+        "feature": "V257",
+        "value": 25.708,
+        "effect": 0.2393
+      }
+    ]
+  },
+  {
+    "TransactionID": 3463434,
+    "score": 6.541,
+    "probability": 0.9986,
+    "cardholder_history": {
+      "earlier_payments": 2,
+      "earlier_known_frauds": 2
+    },
+    "card_history": {
+      "earlier_payments": 418,
+      "earlier_known_frauds": 45
+    },
+    "feature_group_effect": {
+      "Fraud history of card / cardholder": 10.049,
+      "V columns (anonymous)": 0.489,
+      "Card and address columns": 0.172,
+      "Amount": 0.168,
+      "D columns (time gaps)": -0.14,
+      "C columns (counts)": -0.106,
+      "How often the card/address was seen": 0.089,
+      "Identity columns": 0.046,
+      "Other": -0.028
+    },
+    "top_features_shap": [
+      {
+        "feature": "holder_fraud_rate",
+        "value": 0.667,
+        "shap": 7.3851
+      },
+      {
+        "feature": "holder_prev_fraud",
+        "value": 1.099,
+        "shap": 2.3325
+      },
+      {
+        "feature": "card_fraud_rate",
+        "value": 0.107,
+        "shap": 0.4482
+      },
+      {
+        "feature": "holder_prev_count",
+        "value": 1.099,
+        "shap": -0.3655
+      },
+      {
+        "feature": "TransactionAmt",
+        "value": 0.413,
+        "shap": 0.1685
+      },
+      {
+        "feature": "card_prev_fraud",
+        "value": 3.829,
+        "shap": 0.139
+      },
+      {
+        "feature": "C14",
+        "value": -0.105,
+        "shap": -0.1302
+      },
+      {
+        "feature": "C2",
+        "value": -0.069,
+        "shap": 0.1193
+      },
+      {
+        "feature": "V2",
+        "value": 6.634,
+        "shap": -0.1166
+      },
+      {
+        "feature": "V5",
+        "value": 3.265,
+        "shap": 0.1114
+      }
+    ],
+    "top_features_leave_one_out": [
+      {
+        "feature": "holder_fraud_rate",
+        "value": 0.667,
+        "effect": 8.241
+      },
+      {
+        "feature": "holder_prev_fraud",
+        "value": 1.099,
+        "effect": 2.7939
+      },
+      {
+        "feature": "V307",
+        "value": -0.007,
+        "effect": 1.4566
+      },
+      {
+        "feature": "card_fraud_rate",
+        "value": 0.107,
+        "effect": 0.4552
+      },
+      {
+        "feature": "V308",
+        "value": 0.199,
+        "effect": 0.3813
+      },
+      {
+        "feature": "card_prev_count",
+        "value": 6.038,
+        "effect": 0.2854
+      },
+      {
+        "feature": "V310",
+        "value": 0.354,
+        "effect": 0.2147
+      },
+      {
+        "feature": "V5",
+        "value": 3.265,
+        "effect": 0.1943
+      },
+      {
+        "feature": "holder_prev_count",
+        "value": 1.099,
+        "effect": -0.1894
+      },
+      {
+        "feature": "dayofweek",
+        "value": 7.0,
+        "effect": -0.1769
+      }
+    ]
+  },
+  {
+    "TransactionID": 3462929,
+    "score": 6.513,
+    "probability": 0.9985,
+    "cardholder_history": {
+      "earlier_payments": 9,
+      "earlier_known_frauds": 9
+    },
+    "card_history": {
+      "earlier_payments": 32,
+      "earlier_known_frauds": 9
+    },
+    "feature_group_effect": {
+      "Fraud history of card / cardholder": 11.346,
+      "Amount": -0.319,
+      "C columns (counts)": -0.22,
+      "Other": -0.2,
+      "V columns (anonymous)": -0.114,
+      "How often the card/address was seen": 0.082,
+      "Card and address columns": 0.073,
+      "D columns (time gaps)": 0.043,
+      "Identity columns": 0.021
+    },
+    "top_features_shap": [
+      {
+        "feature": "holder_fraud_rate",
+        "value": 0.9,
+        "shap": 8.6129
+      },
+      {
+        "feature": "holder_prev_fraud",
+        "value": 2.303,
+        "shap": 2.7517
+      },
+      {
+        "feature": "holder_prev_count",
+        "value": 2.303,
+        "shap": -0.7056
+      },
+      {
+        "feature": "card_fraud_rate",
+        "value": 0.273,
+        "shap": 0.5226
+      },
+      {
+        "feature": "TransactionAmt",
+        "value": -1.167,
+        "shap": -0.3191
+      },
+      {
+        "feature": "V307",
+        "value": 0.015,
+        "shap": 0.1827
+      },
+      {
+        "feature": "card_prev_fraud",
+        "value": 2.303,
+        "shap": 0.1425
+      },
+      {
+        "feature": "V102",
+        "value": 0.574,
+        "shap": 0.092
+      },
+      {
+        "feature": "D3_missing",
+        "value": 0.0,
+        "shap": -0.0897
+      },
+      {
+        "feature": "C9",
+        "value": -0.014,
+        "shap": 0.0881
+      }
+    ],
+    "top_features_leave_one_out": [
+      {
+        "feature": "holder_fraud_rate",
+        "value": 0.9,
+        "effect": 9.6244
+      },
+      {
+        "feature": "holder_prev_fraud",
+        "value": 2.303,
+        "effect": 3.3508
+      },
+      {
+        "feature": "V307",
+        "value": 0.015,
+        "effect": 2.3087
+      },
+      {
+        "feature": "holder_prev_count",
+        "value": 2.303,
+        "effect": -0.4478
+      },
+      {
+        "feature": "TransactionAmt",
+        "value": -1.167,
+        "effect": -0.2806
+      },
+      {
+        "feature": "card_fraud_rate",
+        "value": 0.273,
+        "effect": 0.2544
+      },
+      {
+        "feature": "V280",
+        "value": 0.254,
+        "effect": 0.1892
+      },
+      {
+        "feature": "D15",
+        "value": 0.504,
+        "effect": 0.1686
+      },
+      {
+        "feature": "V127",
+        "value": 0.149,
+        "effect": -0.1668
+      },
+      {
+        "feature": "V83",
+        "value": -2.121,
+        "effect": 0.1628
+      }
+    ]
+  },
+  {
+    "TransactionID": 3404120,
+    "score": 6.406,
+    "probability": 0.9984,
+    "cardholder_history": {
+      "earlier_payments": 0,
+      "earlier_known_frauds": 0
+    },
+    "card_history": {
+      "earlier_payments": 124,
+      "earlier_known_frauds": 49
+    },
+    "feature_group_effect": {
+      "V columns (anonymous)": 4.587,
+      "Fraud history of card / cardholder": 1.7,
+      "C columns (counts)": 1.326,
+      "Other": 0.769,
+      "D columns (time gaps)": 0.754,
+      "Identity columns": 0.597,
+      "Card and address columns": 0.529,
+      "How often the card/address was seen": 0.302,
+      "Amount": 0.039
+    },
+    "top_features_shap": [
+      {
+        "feature": "V258",
+        "value": 10.594,
+        "shap": 1.5674
+      },
+      {
+        "feature": "card_fraud_rate",
+        "value": 0.392,
+        "shap": 0.8781
+      },
+      {
+        "feature": "holder_prev_count",
+        "value": 0.0,
+        "shap": 0.7042
+      },
+      {
+        "feature": "C13",
+        "value": -0.236,
+        "shap": 0.5912
+      },
+      {
+        "feature": "V87",
+        "value": 23.472,
+        "shap": 0.5654
+      },
+      {
+        "feature": "V45",
+        "value": 4.727,
+        "shap": 0.5211
+      },
+      {
+        "feature": "C14",
+        "value": -0.16,
+        "shap": 0.5063
+      },
+      {
+        "feature": "V257",
+        "value": 17.646,
+        "shap": 0.3509
+      },
+      {
+        "feature": "C4",
+        "value": -0.052,
+        "shap": 0.2989
+      },
+      {
+        "feature": "P_emaildomain",
+        "value": 2.0,
+        "shap": 0.2689
+      }
+    ],
+    "top_features_leave_one_out": [
+      {
+        "feature": "V258",
+        "value": 10.594,
+        "effect": 1.1495
+      },
+      {
+        "feature": "card_fraud_rate",
+        "value": 0.392,
+        "effect": 0.9264
+      },
+      {
+        "feature": "V87",
+        "value": 23.472,
+        "effect": 0.5585
+      },
+      {
+        "feature": "holder_prev_count",
+        "value": 0.0,
+        "effect": 0.5456
+      },
+      {
+        "feature": "id_01",
+        "value": -1.792,
+        "effect": 0.5216
+      },
+      {
+        "feature": "V54_missing",
+        "value": 1.0,
+        "effect": 0.4098
+      },
+      {
+        "feature": "C13",
+        "value": -0.236,
+        "effect": 0.3927
+      },
+      {
+        "feature": "id_20",
+        "value": 1.362,
+        "effect": 0.3709
+      },
+      {
+        "feature": "DeviceType",
+        "value": 3.0,
+        "effect": 0.3641
+      },
+      {
+        "feature": "id_17",
+        "value": 2.96,
+        "effect": 0.362
+      }
+    ]
+  },
+  {
+    "TransactionID": 3469294,
+    "score": 6.376,
+    "probability": 0.9983,
+    "cardholder_history": {
+      "earlier_payments": 0,
+      "earlier_known_frauds": 0
+    },
+    "card_history": {
+      "earlier_payments": 599,
+      "earlier_known_frauds": 151
+    },
+    "feature_group_effect": {
+      "C columns (counts)": 4.467,
+      "V columns (anonymous)": 3.565,
+      "Fraud history of card / cardholder": 1.805,
+      "Card and address columns": 0.375,
+      "D columns (time gaps)": 0.286,
+      "How often the card/address was seen": 0.243,
+      "Amount": -0.135,
+      "Other": -0.096,
+      "Identity columns": 0.065
+    },
+    "top_features_shap": [
+      {
+        "feature": "C1",
+        "value": 1.297,
+        "shap": 2.1039
+      },
+      {
+        "feature": "holder_prev_count",
+        "value": 0.0,
+        "shap": 0.9186
+      },
+      {
+        "feature": "card_fraud_rate",
+        "value": 0.252,
+        "shap": 0.7069
+      },
+      {
+        "feature": "V258",
+        "value": 1.864,
+        "shap": 0.6434
+      },
+      {
+        "feature": "C4",
+        "value": 0.636,
+        "shap": 0.5311
+      },
+      {
+        "feature": "V187",
+        "value": 0.31,
+        "shap": 0.5101
+      },
+      {
+        "feature": "C11",
+        "value": 1.428,
+        "shap": 0.501
+      },
+      {
+        "feature": "C12",
+        "value": 1.56,
+        "shap": 0.4098
+      },
+      {
+        "feature": "V189",
+        "value": 5.885,
+        "shap": 0.3039
+      },
+      {
+        "feature": "V257",
+        "value": 3.135,
+        "shap": 0.2743
+      }
+    ],
+    "top_features_leave_one_out": [
+      {
+        "feature": "C1",
+        "value": 1.297,
+        "effect": 3.9293
+      },
+      {
+        "feature": "holder_prev_count",
+        "value": 0.0,
+        "effect": 1.2526
+      },
+      {
+        "feature": "C11",
+        "value": 1.428,
+        "effect": 0.9662
+      },
+      {
+        "feature": "C4",
+        "value": 0.636,
+        "effect": 0.5907
+      },
+      {
+        "feature": "ProductCD",
+        "value": 3.0,
+        "effect": 0.5194
+      },
+      {
+        "feature": "C12",
+        "value": 1.56,
+        "effect": 0.5073
+      },
+      {
+        "feature": "card_fraud_rate",
+        "value": 0.252,
+        "effect": 0.4428
+      },
+      {
+        "feature": "C9",
+        "value": -0.261,
+        "effect": 0.4273
+      },
+      {
+        "feature": "V187",
+        "value": 0.31,
+        "effect": 0.4223
+      },
+      {
+        "feature": "card_prev_fraud",
+        "value": 5.024,
+        "effect": 0.3943
+      }
+    ]
+  },
+  {
+    "TransactionID": 3430507,
+    "score": 6.342,
+    "probability": 0.9982,
+    "cardholder_history": {
+      "earlier_payments": 0,
+      "earlier_known_frauds": 0
+    },
+    "card_history": {
+      "earlier_payments": 707,
+      "earlier_known_frauds": 9
+    },
+    "feature_group_effect": {
+      "V columns (anonymous)": 4.763,
+      "C columns (counts)": 4.135,
+      "D columns (time gaps)": 0.599,
+      "Fraud history of card / cardholder": 0.533,
+      "Other": 0.426,
+      "Identity columns": -0.269,
+      "How often the card/address was seen": 0.159,
+      "Card and address columns": 0.127,
+      "Amount": 0.067
+    },
+    "top_features_shap": [
+      {
+        "feature": "C1",
+        "value": 0.059,
+        "shap": 1.3879
+      },
+      {
+        "feature": "V258",
+        "value": 1.864,
+        "shap": 0.7424
+      },
+      {
+        "feature": "holder_prev_count",
+        "value": 0.0,
+        "shap": 0.7198
+      },
+      {
+        "feature": "C13",
+        "value": -0.229,
+        "shap": 0.7118
+      },
+      {
+        "feature": "C4",
+        "value": 0.063,
+        "shap": 0.4939
+      },
+      {
+        "feature": "C11",
+        "value": 0.023,
+        "shap": 0.4668
+      },
+      {
+        "feature": "V189",
+        "value": 5.885,
+        "shap": 0.4543
+      },
+      {
+        "feature": "V187",
+        "value": 0.31,
+        "shap": 0.4491
+      },
+      {
+        "feature": "V256",
+        "value": 3.98,
+        "shap": 0.3286
+      },
+      {
+        "feature": "V257",
+        "value": 3.135,
+        "shap": 0.2701
+      }
+    ],
+    "top_features_leave_one_out": [
+      {
+        "feature": "C1",
+        "value": 0.059,
+        "effect": 2.0042
+      },
+      {
+        "feature": "C4",
+        "value": 0.063,
+        "effect": 0.9591
+      },
+      {
+        "feature": "C2",
+        "value": 0.053,
+        "effect": 0.7643
+      },
+      {
+        "feature": "holder_prev_count",
+        "value": 0.0,
+        "effect": 0.7411
+      },
+      {
+        "feature": "C11",
+        "value": 0.023,
+        "effect": 0.518
+      },
+      {
+        "feature": "V277",
+        "value": 0.325,
+        "effect": 0.4886
+      },
+      {
+        "feature": "V264",
+        "value": 0.17,
+        "effect": 0.4534
+      },
+      {
+        "feature": "V189",
+        "value": 5.885,
+        "effect": 0.4416
+      },
+      {
+        "feature": "V256",
+        "value": 3.98,
+        "effect": 0.3698
+      },
+      {
+        "feature": "V258",
+        "value": 1.864,
+        "effect": 0.2991
+      }
+    ]
+  },
+  {
+    "TransactionID": 3412843,
+    "score": 6.173,
+    "probability": 0.9979,
+    "cardholder_history": {
+      "earlier_payments": 3,
+      "earlier_known_frauds": 3
+    },
+    "card_history": {
+      "earlier_payments": 1632,
+      "earlier_known_frauds": 19
+    },
+    "feature_group_effect": {
+      "Fraud history of card / cardholder": 10.568,
+      "V columns (anonymous)": 0.498,
+      "Other": -0.398,
+      "D columns (time gaps)": -0.368,
+      "Card and address columns": -0.103,
+      "Amount": 0.084,
+      "How often the card/address was seen": 0.078,
+      "Identity columns": 0.061,
+      "C columns (counts)": -0.048
+    },
+    "top_features_shap": [
+      {
+        "feature": "holder_fraud_rate",
+        "value": 0.75,
+        "shap": 8.3412
+      },
+      {
+        "feature": "holder_prev_fraud",
+        "value": 1.386,
+        "shap": 2.5538
+      },
+      {
+        "feature": "holder_prev_count",
+        "value": 1.386,
+        "shap": -0.4112
+      },
+      {
+        "feature": "P_emaildomain",
+        "value": 10.0,
+        "shap": -0.2881
+      },
+      {
+        "feature": "V312",
+        "value": 0.805,
+        "shap": 0.148
+      },
+      {
+        "feature": "dist1",
+        "value": -0.088,
+        "shap": -0.1446
+      },
+      {
+        "feature": "V308",
+        "value": 0.118,
+        "shap": 0.1275
+      },
+      {
+        "feature": "V307",
+        "value": -0.001,
+        "shap": 0.1217
+      },
+      {
+        "feature": "card2",
+        "value": -1.61,
+        "shap": -0.1142
+      },
+      {
+        "feature": "card_prev_fraud",
+        "value": 2.996,
+        "shap": 0.0991
+      }
+    ],
+    "top_features_leave_one_out": [
+      {
+        "feature": "holder_fraud_rate",
+        "value": 0.75,
+        "effect": 9.4042
+      },
+      {
+        "feature": "holder_prev_fraud",
+        "value": 1.386,
+        "effect": 3.038
+      },
+      {
+        "feature": "V307",
+        "value": -0.001,
+        "effect": 1.8316
+      },
+      {
+        "feature": "V96",
+        "value": 0.377,
+        "effect": 0.4736
+      },
+      {
+        "feature": "V308",
+        "value": 0.118,
+        "effect": 0.4266
+      },
+      {
+        "feature": "card2",
+        "value": -1.61,
+        "effect": -0.2955
+      },
+      {
+        "feature": "dist1",
+        "value": -0.088,
+        "effect": -0.2852
+      },
+      {
+        "feature": "D1",
+        "value": 2.739,
+        "effect": 0.2482
+      },
+      {
+        "feature": "V280",
+        "value": 0.254,
+        "effect": 0.2398
+      },
+      {
+        "feature": "P_emaildomain",
+        "value": 10.0,
+        "effect": -0.2247
+      }
+    ]
+  },
+  {
+    "TransactionID": 3430474,
+    "score": 6.108,
+    "probability": 0.9978,
+    "cardholder_history": {
+      "earlier_payments": 1,
+      "earlier_known_frauds": 1
+    },
+    "card_history": {
+      "earlier_payments": 6,
+      "earlier_known_frauds": 1
+    },
+    "feature_group_effect": {
+      "Fraud history of card / cardholder": 6.386,
+      "C columns (counts)": 3.149,
+      "D columns (time gaps)": 0.319,
+      "Other": 0.316,
+      "Identity columns": -0.272,
+      "V columns (anonymous)": 0.195,
+      "Card and address columns": 0.1,
+      "Amount": 0.091,
+      "How often the card/address was seen": 0.022
+    },
+    "top_features_shap": [
+      {
+        "feature": "holder_fraud_rate",
+        "value": 0.5,
+        "shap": 4.2585
+      },
+      {
+        "feature": "holder_prev_fraud",
+        "value": 0.693,
+        "shap": 1.7049
+      },
+      {
+        "feature": "C1",
+        "value": 0.052,
+        "shap": 1.0557
+      },
+      {
+        "feature": "C13",
+        "value": -0.229,
+        "shap": 0.6486
+      },
+      {
+        "feature": "card_fraud_rate",
+        "value": 0.143,
+        "shap": 0.4354
+      },
+      {
+        "feature": "C11",
+        "value": 0.023,
+        "shap": 0.2843
+      },
+      {
+        "feature": "C14",
+        "value": -0.141,
+        "shap": 0.2769
+      },
+      {
+        "feature": "V152",
+        "value": -0.055,
+        "shap": 0.2088
+      },
+      {
+        "feature": "C2",
+        "value": 0.042,
+        "shap": 0.2014
+      },
+      {
+        "feature": "V308",
+        "value": -0.166,
+        "shap": -0.1779
+      }
+    ],
+    "top_features_leave_one_out": [
+      {
+        "feature": "holder_fraud_rate",
+        "value": 0.5,
+        "effect": 2.2497
+      },
+      {
+        "feature": "V307",
+        "value": -0.024,
+        "effect": 1.8083
+      },
+      {
+        "feature": "holder_prev_fraud",
+        "value": 0.693,
+        "effect": 1.4461
+      },
+      {
+        "feature": "C1",
+        "value": 0.052,
+        "effect": 1.1128
+      },
+      {
+        "feature": "C2",
+        "value": 0.042,
+        "effect": 0.5541
+      },
+      {
+        "feature": "D1",
+        "value": -0.484,
+        "effect": 0.4337
+      },
+      {
+        "feature": "D2_missing",
+        "value": 1.0,
+        "effect": -0.376
+      },
+      {
+        "feature": "card_count",
+        "value": -1.909,
+        "effect": 0.2923
+      },
+      {
+        "feature": "card6",
+        "value": 3.0,
+        "effect": 0.2767
+      },
+      {
+        "feature": "card_prev_count",
+        "value": 1.946,
+        "effect": 0.2444
+      }
+    ]
+  },
+  {
+    "TransactionID": 3469287,
+    "score": 6.078,
+    "probability": 0.9977,
+    "cardholder_history": {
+      "earlier_payments": 0,
+      "earlier_known_frauds": 0
+    },
+    "card_history": {
+      "earlier_payments": 1419,
+      "earlier_known_frauds": 244
+    },
+    "feature_group_effect": {
+      "C columns (counts)": 4.769,
+      "V columns (anonymous)": 2.804,
+      "Fraud history of card / cardholder": 1.435,
+      "D columns (time gaps)": 0.547,
+      "Card and address columns": 0.522,
+      "How often the card/address was seen": 0.284,
+      "Amount": -0.208,
+      "Identity columns": 0.15,
+      "Other": -0.027
+    },
+    "top_features_shap": [
+      {
+        "feature": "C1",
+        "value": 1.297,
+        "shap": 2.1466
+      },
+      {
+        "feature": "holder_prev_count",
+        "value": 0.0,
+        "shap": 0.8581
+      },
+      {
+        "feature": "card_fraud_rate",
+        "value": 0.172,
+        "shap": 0.642
+      },
+      {
+        "feature": "C11",
+        "value": 1.428,
+        "shap": 0.6045
+      },
+      {
+        "feature": "C12",
+        "value": 1.56,
+        "shap": 0.4344
+      },
+      {
+        "feature": "C4",
+        "value": 0.636,
+        "shap": 0.3814
+      },
+      {
+        "feature": "C8",
+        "value": 1.275,
+        "shap": 0.3471
+      },
+      {
+        "feature": "C10",
+        "value": 0.362,
+        "shap": 0.3096
+      },
+      {
+        "feature": "V258",
+        "value": 0.894,
+        "shap": 0.2409
+      },
+      {
+        "feature": "DeviceInfo",
+        "value": 34.0,
+        "shap": -0.2346
+      }
+    ],
+    "top_features_leave_one_out": [
+      {
+        "feature": "C1",
+        "value": 1.297,
+        "effect": 3.9428
+      },
+      {
+        "feature": "holder_prev_count",
+        "value": 0.0,
+        "effect": 1.2764
+      },
+      {
+        "feature": "C11",
+        "value": 1.428,
+        "effect": 1.211
+      },
+      {
+        "feature": "C10",
+        "value": 0.362,
+        "effect": 0.6334
+      },
+      {
+        "feature": "C12",
+        "value": 1.56,
+        "effect": 0.5417
+      },
+      {
+        "feature": "addr1_count",
+        "value": -2.634,
+        "effect": 0.5322
+      },
+      {
+        "feature": "C9",
+        "value": -0.261,
+        "effect": 0.4571
+      },
+      {
+        "feature": "C4",
+        "value": 0.636,
+        "effect": 0.4533
+      },
+      {
+        "feature": "ProductCD",
+        "value": 3.0,
+        "effect": 0.4192
+      },
+      {
+        "feature": "C2",
+        "value": 1.476,
+        "effect": 0.3549
+      }
+    ]
+  },
+  {
+    "TransactionID": 3446589,
+    "score": 5.954,
+    "probability": 0.9974,
+    "cardholder_history": {
+      "earlier_payments": 2,
+      "earlier_known_frauds": 2
+    },
+    "card_history": {
+      "earlier_payments": 796,
+      "earlier_known_frauds": 19
+    },
+    "feature_group_effect": {
+      "Fraud history of card / cardholder": 9.907,
+      "Amount": 0.3,
+      "D columns (time gaps)": -0.231,
+      "V columns (anonymous)": 0.112,
+      "C columns (counts)": -0.063,
+      "Identity columns": 0.057,
+      "How often the card/address was seen": 0.053,
+      "Card and address columns": 0.018,
+      "Other": 0.0
+    },
+    "top_features_shap": [
+      {
+        "feature": "holder_fraud_rate",
+        "value": 0.667,
+        "shap": 7.4432
+      },
+      {
+        "feature": "holder_prev_fraud",
+        "value": 1.099,
+        "shap": 2.4645
+      },
+      {
+        "feature": "TransactionAmt",
+        "value": 1.113,
+        "shap": 0.3003
+      },
+      {
+        "feature": "holder_prev_count",
+        "value": 1.099,
+        "shap": -0.2714
+      },
+      {
+        "feature": "card2",
+        "value": -1.68,
+        "shap": -0.1866
+      },
+      {
+        "feature": "card_fraud_rate",
+        "value": 0.024,
+        "shap": 0.1346
+      },
+      {
+        "feature": "card_prev_fraud",
+        "value": 2.996,
+        "shap": 0.1249
+      },
+      {
+        "feature": "V2",
+        "value": 6.634,
+        "shap": -0.1169
+      },
+      {
+        "feature": "V312",
+        "value": 0.949,
+        "shap": 0.1163
+      },
+      {
+        "feature": "V308",
+        "value": 0.158,
+        "shap": 0.0951
+      }
+    ],
+    "top_features_leave_one_out": [
+      {
+        "feature": "holder_fraud_rate",
+        "value": 0.667,
+        "effect": 8.1328
+      },
+      {
+        "feature": "holder_prev_fraud",
+        "value": 1.099,
+        "effect": 2.9272
+      },
+      {
+        "feature": "V307",
+        "value": -0.023,
+        "effect": 2.1506
+      },
+      {
+        "feature": "V308",
+        "value": 0.158,
+        "effect": 0.336
+      },
+      {
+        "feature": "V280",
+        "value": 0.046,
+        "effect": 0.2541
+      },
+      {
+        "feature": "V128",
+        "value": 0.303,
+        "effect": 0.215
+      },
+      {
+        "feature": "V310",
+        "value": 0.279,
+        "effect": 0.2051
+      },
+      {
+        "feature": "card_fraud_rate",
+        "value": 0.024,
+        "effect": 0.1651
+      },
+      {
+        "feature": "D11",
+        "value": -0.589,
+        "effect": -0.1618
+      },
+      {
+        "feature": "card2",
+        "value": -1.68,
+        "effect": -0.1358
+      }
+    ]
+  },
+  {
+    "TransactionID": 3415211,
+    "score": 5.938,
+    "probability": 0.9974,
+    "cardholder_history": {
+      "earlier_payments": 0,
+      "earlier_known_frauds": 0
+    },
+    "card_history": {
+      "earlier_payments": 1419,
+      "earlier_known_frauds": 244
+    },
+    "feature_group_effect": {
+      "V columns (anonymous)": 3.881,
+      "C columns (counts)": 3.185,
+      "Fraud history of card / cardholder": 1.674,
+      "Other": 0.453,
+      "Card and address columns": 0.341,
+      "D columns (time gaps)": 0.322,
+      "Identity columns": 0.292,
+      "Amount": -0.185,
+      "How often the card/address was seen": 0.174
+    },
+    "top_features_shap": [
+      {
+        "feature": "C1",
+        "value": 0.007,
+        "shap": 1.5616
+      },
+      {
+        "feature": "V45",
+        "value": 25.813,
+        "shap": 1.0742
+      },
+      {
+        "feature": "holder_prev_count",
+        "value": 0.0,
+        "shap": 0.9691
+      },
+      {
+        "feature": "card_fraud_rate",
+        "value": 0.172,
+        "shap": 0.7419
+      },
+      {
+        "feature": "V258",
+        "value": 1.864,
+        "shap": 0.5932
+      },
+      {
+        "feature": "V38",
+        "value": 31.836,
+        "shap": -0.4479
+      },
+      {
+        "feature": "C4",
+        "value": -0.039,
+        "shap": 0.4326
+      },
+      {
+        "feature": "V187",
+        "value": 0.31,
+        "shap": 0.4296
+      },
+      {
+        "feature": "V44",
+        "value": 28.847,
+        "shap": 0.3696
+      },
+      {
+        "feature": "V189",
+        "value": 5.885,
+        "shap": 0.3455
+      }
+    ],
+    "top_features_leave_one_out": [
+      {
+        "feature": "C1",
+        "value": 0.007,
+        "effect": 2.6481
+      },
+      {
+        "feature": "holder_prev_count",
+        "value": 0.0,
+        "effect": 1.1574
+      },
+      {
+        "feature": "card_fraud_rate",
+        "value": 0.172,
+        "effect": 0.8136
+      },
+      {
+        "feature": "V45",
+        "value": 25.813,
+        "effect": 0.7103
+      },
+      {
+        "feature": "V40",
+        "value": 8.783,
+        "effect": 0.6979
+      },
+      {
+        "feature": "ProductCD",
+        "value": 3.0,
+        "effect": 0.5961
+      },
+      {
+        "feature": "C11",
+        "value": -0.06,
+        "effect": 0.5928
+      },
+      {
+        "feature": "C9",
+        "value": -0.261,
+        "effect": 0.4562
+      },
+      {
+        "feature": "V44",
+        "value": 28.847,
+        "effect": 0.4303
+      },
+      {
+        "feature": "C4",
+        "value": -0.039,
+        "effect": 0.3705
+      }
+    ]
+  },
+  {
+    "TransactionID": 3404016,
+    "score": 5.893,
+    "probability": 0.9972,
+    "cardholder_history": {
+      "earlier_payments": 3,
+      "earlier_known_frauds": 3
+    },
+    "card_history": {
+      "earlier_payments": 1632,
+      "earlier_known_frauds": 19
+    },
+    "feature_group_effect": {
+      "Fraud history of card / cardholder": 8.758,
+      "Amount": 0.554,
+      "C columns (counts)": 0.441,
+      "Card and address columns": 0.372,
+      "V columns (anonymous)": -0.158,
+      "Other": 0.135,
+      "Identity columns": 0.033,
+      "How often the card/address was seen": -0.026,
+      "D columns (time gaps)": -0.016
+    },
+    "top_features_shap": [
+      {
+        "feature": "holder_fraud_rate",
+        "value": 0.75,
+        "shap": 7.1189
+      },
+      {
+        "feature": "holder_prev_fraud",
+        "value": 1.386,
+        "shap": 2.0624
+      },
+      {
+        "feature": "TransactionAmt",
+        "value": 1.457,
+        "shap": 0.554
+      },
+      {
+        "feature": "holder_prev_count",
+        "value": 1.386,
+        "shap": -0.457
+      },
+      {
+        "feature": "C1",
+        "value": 0.02,
+        "shap": 0.4416
+      },
+      {
+        "feature": "D15",
+        "value": 2.553,
+        "shap": -0.2512
+      },
+      {
+        "feature": "C13",
+        "value": 0.373,
+        "shap": -0.2177
+      },
+      {
+        "feature": "C9",
+        "value": 0.357,
+        "shap": 0.1659
+      },
+      {
+        "feature": "D11",
+        "value": 4.079,
+        "shap": -0.1549
+      },
+      {
+        "feature": "D1",
+        "value": 0.341,
+        "shap": 0.1426
+      }
+    ],
+    "top_features_leave_one_out": [
+      {
+        "feature": "holder_fraud_rate",
+        "value": 0.75,
+        "effect": 7.2727
+      },
+      {
+        "feature": "holder_prev_fraud",
+        "value": 1.386,
+        "effect": 2.4361
+      },
+      {
+        "feature": "V307",
+        "value": -0.13,
+        "effect": 1.3202
+      },
+      {
+        "feature": "D1",
+        "value": 0.341,
+        "effect": 0.9884
+      },
+      {
+        "feature": "TransactionAmt",
+        "value": 1.457,
+        "effect": 0.6034
+      },
+      {
+        "feature": "V282",
+        "value": -0.91,
+        "effect": 0.4667
+      },
+      {
+        "feature": "C14",
+        "value": 0.15,
+        "effect": -0.4408
+      },
+      {
+        "feature": "C1",
+        "value": 0.02,
+        "effect": 0.3689
+      },
+      {
+        "feature": "C13",
+        "value": 0.373,
+        "effect": -0.3157
+      },
+      {
+        "feature": "dayofweek",
+        "value": 7.0,
+        "effect": 0.2216
+      }
+    ]
+  },
+  {
+    "TransactionID": 3417415,
+    "score": 5.848,
+    "probability": 0.9971,
+    "cardholder_history": {
+      "earlier_payments": 2,
+      "earlier_known_frauds": 2
+    },
+    "card_history": {
+      "earlier_payments": 667,
+      "earlier_known_frauds": 7
+    },
+    "feature_group_effect": {
+      "Fraud history of card / cardholder": 9.886,
+      "Amount": -0.355,
+      "D columns (time gaps)": 0.159,
+      "How often the card/address was seen": 0.137,
+      "Other": 0.124,
+      "V columns (anonymous)": 0.118,
+      "Card and address columns": -0.078,
+      "Identity columns": 0.045,
+      "C columns (counts)": 0.01
+    },
+    "top_features_shap": [
+      {
+        "feature": "holder_fraud_rate",
+        "value": 0.667,
+        "shap": 7.6068
+      },
+      {
+        "feature": "holder_prev_fraud",
+        "value": 1.099,
+        "shap": 2.3096
+      },
+      {
+        "feature": "TransactionAmt",
+        "value": -1.126,
+        "shap": -0.3547
+      },
+      {
+        "feature": "holder_prev_count",
+        "value": 1.099,
+        "shap": -0.2054
+      },
+      {
+        "feature": "dist1",
+        "value": 0.522,
+        "shap": -0.1358
+      },
+      {
+        "feature": "card_prev_fraud",
+        "value": 2.079,
+        "shap": 0.1241
+      },
+      {
+        "feature": "card_prev_count",
+        "value": 6.504,
+        "shap": 0.1099
+      },
+      {
+        "feature": "C11",
+        "value": -0.087,
+        "shap": 0.1014
+      },
+      {
+        "feature": "V285",
+        "value": 0.612,
+        "shap": -0.0935
+      },
+      {
+        "feature": "D4",
+        "value": -0.506,
+        "shap": 0.0832
+      }
+    ],
+    "top_features_leave_one_out": [
+      {
+        "feature": "holder_fraud_rate",
+        "value": 0.667,
+        "effect": 8.5143
+      },
+      {
+        "feature": "holder_prev_fraud",
+        "value": 1.099,
+        "effect": 2.626
+      },
+      {
+        "feature": "V307",
+        "value": -0.059,
+        "effect": 1.592
+      },
+      {
+        "feature": "card_prev_count",
+        "value": 6.504,
+        "effect": 0.4012
+      },
+      {
+        "feature": "dist1",
+        "value": 0.522,
+        "effect": -0.3646
+      },
+      {
+        "feature": "C11",
+        "value": -0.087,
+        "effect": 0.2645
+      },
+      {
+        "feature": "D1",
+        "value": 1.107,
+        "effect": 0.2544
+      },
+      {
+        "feature": "TransactionAmt",
+        "value": -1.126,
+        "effect": -0.2094
+      },
+      {
+        "feature": "V280",
+        "value": 0.046,
+        "effect": 0.1632
+      },
+      {
+        "feature": "D11",
+        "value": 1.407,
+        "effect": 0.1426
+      }
+    ]
+  },
+  {
+    "TransactionID": 3439101,
+    "score": 5.817,
+    "probability": 0.997,
+    "cardholder_history": {
+      "earlier_payments": 1,
+      "earlier_known_frauds": 1
+    },
+    "card_history": {
+      "earlier_payments": 1833,
+      "earlier_known_frauds": 51
+    },
+    "feature_group_effect": {
+      "Fraud history of card / cardholder": 9.117,
+      "V columns (anonymous)": 0.542,
+      "C columns (counts)": 0.209,
+      "Card and address columns": 0.138,
+      "How often the card/address was seen": 0.069,
+      "Identity columns": 0.058,
+      "Amount": -0.053,
+      "Other": -0.036,
+      "D columns (time gaps)": -0.029
+    },
+    "top_features_shap": [
+      {
+        "feature": "holder_fraud_rate",
+        "value": 0.5,
+        "shap": 6.5186
+      },
+      {
+        "feature": "holder_prev_fraud",
+        "value": 0.693,
+        "shap": 2.4171
+      },
+      {
+        "feature": "card_fraud_rate",
+        "value": 0.028,
+        "shap": 0.1959
+      },
+      {
+        "feature": "P_emaildomain",
+        "value": 6.0,
+        "shap": -0.1468
+      },
+      {
+        "feature": "V296",
+        "value": 2.169,
+        "shap": 0.1331
+      },
+      {
+        "feature": "V105",
+        "value": 3.453,
+        "shap": 0.1155
+      },
+      {
+        "feature": "C11",
+        "value": -0.069,
+        "shap": 0.1073
+      },
+      {
+        "feature": "C14",
+        "value": -0.105,
+        "shap": -0.0954
+      },
+      {
+        "feature": "C9",
+        "value": 0.048,
+        "shap": 0.0917
+      },
+      {
+        "feature": "V297",
+        "value": 5.234,
+        "shap": -0.0893
+      }
+    ],
+    "top_features_leave_one_out": [
+      {
+        "feature": "holder_fraud_rate",
+        "value": 0.5,
+        "effect": 7.4134
+      },
+      {
+        "feature": "holder_prev_fraud",
+        "value": 0.693,
+        "effect": 3.2167
+      },
+      {
+        "feature": "V307",
+        "value": -0.051,
+        "effect": 1.2099
+      },
+      {
+        "feature": "addr1_count",
+        "value": 0.434,
+        "effect": -0.368
+      },
+      {
+        "feature": "V308",
+        "value": 0.087,
+        "effect": 0.3066
+      },
+      {
+        "feature": "card_count",
+        "value": 0.707,
+        "effect": 0.3012
+      },
+      {
+        "feature": "dist1",
+        "value": 1.81,
+        "effect": 0.2456
+      },
+      {
+        "feature": "M3",
+        "value": 3.0,
+        "effect": 0.2278
+      },
+      {
+        "feature": "C13",
+        "value": -0.178,
+        "effect": -0.2109
+      },
+      {
+        "feature": "card_fraud_rate",
+        "value": 0.028,
+        "effect": 0.2007
+      }
+    ]
+  },
+  {
+    "TransactionID": 3445882,
+    "score": 5.728,
+    "probability": 0.9968,
+    "cardholder_history": {
+      "earlier_payments": 1,
+      "earlier_known_frauds": 1
+    },
+    "card_history": {
+      "earlier_payments": 1204,
+      "earlier_known_frauds": 52
+    },
+    "feature_group_effect": {
+      "Fraud history of card / cardholder": 9.451,
+      "V columns (anonymous)": 0.3,
+      "D columns (time gaps)": -0.201,
+      "Amount": 0.177,
+      "Card and address columns": -0.175,
+      "C columns (counts)": 0.139,
+      "Other": 0.102,
+      "How often the card/address was seen": 0.089,
+      "Identity columns": 0.044
+    },
+    "top_features_shap": [
+      {
+        "feature": "holder_fraud_rate",
+        "value": 0.5,
+        "shap": 6.7365
+      },
+      {
+        "feature": "holder_prev_fraud",
+        "value": 0.693,
+        "shap": 2.5444
+      },
+      {
+        "feature": "TransactionAmt",
+        "value": 0.989,
+        "shap": 0.1768
+      },
+      {
+        "feature": "card_fraud_rate",
+        "value": 0.043,
+        "shap": 0.1675
+      },
+      {
+        "feature": "M5",
+        "value": 3.0,
+        "shap": 0.1493
+      },
+      {
+        "feature": "holder_prev_count",
+        "value": 0.693,
+        "shap": -0.1456
+      },
+      {
+        "feature": "D10",
+        "value": 2.21,
+        "shap": -0.1346
+      },
+      {
+        "feature": "dist1",
+        "value": -0.162,
+        "shap": -0.1345
+      },
+      {
+        "feature": "addr1",
+        "value": 2.3,
+        "shap": -0.1325
+      },
+      {
+        "feature": "P_emaildomain",
+        "value": 10.0,
+        "shap": -0.127
+      }
+    ],
+    "top_features_leave_one_out": [
+      {
+        "feature": "holder_fraud_rate",
+        "value": 0.5,
+        "effect": 7.9527
+      },
+      {
+        "feature": "holder_prev_fraud",
+        "value": 0.693,
+        "effect": 3.4183
+      },
+      {
+        "feature": "V307",
+        "value": 0.506,
+        "effect": 1.9625
+      },
+      {
+        "feature": "D10",
+        "value": 2.21,
+        "effect": -0.355
+      },
+      {
+        "feature": "addr1",
+        "value": 2.3,
+        "effect": -0.2925
+      },
+      {
+        "feature": "P_emaildomain",
+        "value": 10.0,
+        "effect": 0.2835
+      },
+      {
+        "feature": "V308",
+        "value": 1.354,
+        "effect": 0.2785
+      },
+      {
+        "feature": "M3",
+        "value": 3.0,
+        "effect": -0.2152
+      },
+      {
+        "feature": "dist1",
+        "value": -0.162,
+        "effect": -0.1952
+      },
+      {
+        "feature": "D15",
+        "value": 1.809,
+        "effect": 0.1912
+      }
+    ]
+  },
+  {
+    "TransactionID": 3402672,
+    "score": 5.706,
+    "probability": 0.9967,
+    "cardholder_history": {
+      "earlier_payments": 8,
+      "earlier_known_frauds": 8
+    },
+    "card_history": {
+      "earlier_payments": 354,
+      "earlier_known_frauds": 24
+    },
+    "feature_group_effect": {
+      "Fraud history of card / cardholder": 10.648,
+      "V columns (anonymous)": -0.938,
+      "D columns (time gaps)": 0.251,
+      "Amount": -0.241,
+      "Card and address columns": 0.229,
+      "C columns (counts)": -0.119,
+      "How often the card/address was seen": 0.044,
+      "Identity columns": 0.024,
+      "Other": 0.008
+    },
+    "top_features_shap": [
+      {
+        "feature": "holder_fraud_rate",
+        "value": 0.889,
+        "shap": 8.5071
+      },
+      {
+        "feature": "holder_prev_fraud",
+        "value": 2.197,
+        "shap": 2.2008
+      },
+      {
+        "feature": "holder_prev_count",
+        "value": 2.197,
+        "shap": -0.5232
+      },
+      {
+        "feature": "card_fraud_rate",
+        "value": 0.068,
+        "shap": 0.3406
+      },
+      {
+        "feature": "TransactionAmt",
+        "value": -0.985,
+        "shap": -0.2413
+      },
+      {
+        "feature": "D11",
+        "value": 3.199,
+        "shap": -0.1936
+      },
+      {
+        "feature": "D1",
+        "value": 0.628,
+        "shap": 0.1529
+      },
+      {
+        "feature": "C13",
+        "value": 0.119,
+        "shap": -0.12
+      },
+      {
+        "feature": "V70",
+        "value": 1.244,
+        "shap": -0.1101
+      },
+      {
+        "feature": "C2",
+        "value": -0.074,
+        "shap": 0.1077
+      }
+    ],
+    "top_features_leave_one_out": [
+      {
+        "feature": "holder_fraud_rate",
+        "value": 0.889,
+        "effect": 9.9445
+      },
+      {
+        "feature": "holder_prev_fraud",
+        "value": 2.197,
+        "effect": 2.4727
+      },
+      {
+        "feature": "V307",
+        "value": -0.112,
+        "effect": 1.2643
+      },
+      {
+        "feature": "D1",
+        "value": 0.628,
+        "effect": 0.8195
+      },
+      {
+        "feature": "card_fraud_rate",
+        "value": 0.068,
+        "effect": 0.488
+      },
+      {
+        "feature": "D10",
+        "value": 2.033,
+        "effect": 0.3261
+      },
+      {
+        "feature": "D2",
+        "value": 0.403,
+        "effect": 0.3009
+      },
+      {
+        "feature": "D11",
+        "value": 3.199,
+        "effect": -0.2859
+      },
+      {
+        "feature": "C1",
+        "value": -0.077,
+        "effect": 0.2788
+      },
+      {
+        "feature": "TransactionAmt",
+        "value": -0.985,
+        "effect": -0.2509
+      }
+    ]
+  },
+  {
+    "TransactionID": 3464819,
+    "score": 5.651,
+    "probability": 0.9965,
+    "cardholder_history": {
+      "earlier_payments": 0,
+      "earlier_known_frauds": 0
+    },
+    "card_history": {
+      "earlier_payments": 1404,
+      "earlier_known_frauds": 126
+    },
+    "feature_group_effect": {
+      "C columns (counts)": 3.803,
+      "V columns (anonymous)": 2.945,
+      "Fraud history of card / cardholder": 1.741,
+      "Other": 0.579,
+      "Card and address columns": 0.364,
+      "Identity columns": 0.265,
+      "How often the card/address was seen": 0.129,
+      "D columns (time gaps)": 0.057,
+      "Amount": -0.033
+    },
+    "top_features_shap": [
+      {
+        "feature": "C1",
+        "value": 0.091,
+        "shap": 1.7768
+      },
+      {
+        "feature": "holder_prev_count",
+        "value": 0.0,
+        "shap": 1.0911
+      },
+      {
+        "feature": "V87",
+        "value": 14.872,
+        "shap": 0.6178
+      },
+      {
+        "feature": "C4",
+        "value": 0.063,
+        "shap": 0.4877
+      },
+      {
+        "feature": "card_fraud_rate",
+        "value": 0.09,
+        "shap": 0.4717
+      },
+      {
+        "feature": "C13",
+        "value": -0.222,
+        "shap": 0.4619
+      },
+      {
+        "feature": "C11",
+        "value": -0.069,
+        "shap": 0.2947
+      },
+      {
+        "feature": "ProductCD",
+        "value": 3.0,
+        "shap": 0.2278
+      },
+      {
+        "feature": "C10",
+        "value": 0.124,
+        "shap": 0.195
+      },
+      {
+        "feature": "V187",
+        "value": 0.133,
+        "shap": 0.1911
+      }
+    ],
+    "top_features_leave_one_out": [
+      {
+        "feature": "C1",
+        "value": 0.091,
+        "effect": 3.2108
+      },
+      {
+        "feature": "holder_prev_count",
+        "value": 0.0,
+        "effect": 1.7159
+      },
+      {
+        "feature": "C4",
+        "value": 0.063,
+        "effect": 1.0917
+      },
+      {
+        "feature": "card_fraud_rate",
+        "value": 0.09,
+        "effect": 0.7687
+      },
+      {
+        "feature": "C11",
+        "value": -0.069,
+        "effect": 0.7092
+      },
+      {
+        "feature": "ProductCD",
+        "value": 3.0,
+        "effect": 0.5663
+      },
+      {
+        "feature": "V87",
+        "value": 14.872,
+        "effect": 0.5549
+      },
+      {
+        "feature": "C9",
+        "value": -0.261,
+        "effect": 0.3687
+      },
+      {
+        "feature": "D15",
+        "value": -0.351,
+        "effect": -0.3383
+      },
+      {
+        "feature": "C8",
+        "value": 0.02,
+        "effect": 0.2757
+      }
+    ]
+  },
+  {
+    "TransactionID": 3451192,
+    "score": 5.576,
+    "probability": 0.9962,
+    "cardholder_history": {
+      "earlier_payments": 1,
+      "earlier_known_frauds": 1
+    },
+    "card_history": {
+      "earlier_payments": 1204,
+      "earlier_known_frauds": 52
+    },
+    "feature_group_effect": {
+      "Fraud history of card / cardholder": 8.682,
+      "V columns (anonymous)": 0.687,
+      "Amount": 0.163,
+      "Other": 0.146,
+      "How often the card/address was seen": 0.139,
+      "C columns (counts)": 0.103,
+      "D columns (time gaps)": -0.1,
+      "Card and address columns": -0.096,
+      "Identity columns": 0.05
+    },
+    "top_features_shap": [
+      {
+        "feature": "holder_fraud_rate",
+        "value": 0.5,
+        "shap": 6.2671
+      },
+      {
+        "feature": "holder_prev_fraud",
+        "value": 0.693,
+        "shap": 2.3237
+      },
+      {
+        "feature": "holder_prev_count",
+        "value": 0.693,
+        "shap": -0.1793
+      },
+      {
+        "feature": "M5",
+        "value": 3.0,
+        "shap": 0.1777
+      },
+      {
+        "feature": "card_fraud_rate",
+        "value": 0.043,
+        "shap": 0.1693
+      },
+      {
+        "feature": "TransactionAmt",
+        "value": 0.989,
+        "shap": 0.1629
+      },
+      {
+        "feature": "P_emaildomain",
+        "value": 10.0,
+        "shap": -0.1455
+      },
+      {
+        "feature": "D10",
+        "value": 2.222,
+        "shap": -0.1437
+      },
+      {
+        "feature": "C13",
+        "value": -0.135,
+        "shap": -0.1358
+      },
+      {
+        "feature": "V307",
+        "value": 0.764,
+        "shap": 0.1338
+      }
+    ],
+    "top_features_leave_one_out": [
+      {
+        "feature": "holder_fraud_rate",
+        "value": 0.5,
+        "effect": 6.9673
+      },
+      {
+        "feature": "holder_prev_fraud",
+        "value": 0.693,
+        "effect": 2.8349
+      },
+      {
+        "feature": "V307",
+        "value": 0.764,
+        "effect": 1.9156
+      },
+      {
+        "feature": "P_emaildomain",
+        "value": 10.0,
+        "effect": 0.3582
+      },
+      {
+        "feature": "V308",
+        "value": 2.002,
+        "effect": 0.2785
+      },
+      {
+        "feature": "D10",
+        "value": 2.222,
+        "effect": -0.276
+      },
+      {
+        "feature": "dist1",
+        "value": -0.162,
+        "effect": -0.1952
+      },
+      {
+        "feature": "M5",
+        "value": 3.0,
+        "effect": 0.1933
+      },
+      {
+        "feature": "V280",
+        "value": 1.293,
+        "effect": 0.1732
+      },
+      {
+        "feature": "card2",
+        "value": 0.959,
+        "effect": 0.1616
+      }
+    ]
+  }
+]

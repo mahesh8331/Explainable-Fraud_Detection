@@ -1,0 +1,2 @@
+model,PR-AUC,ROC-AUC,recall@prec50,recall@prec80
+LightGBM + fraud history,0.7003,0.9391,0.6917,0.5976

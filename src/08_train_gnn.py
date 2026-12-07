@@ -12,8 +12,9 @@ EVAL_EVERY = 5    # check the validation score every this many epochs
 PATIENCE = 6        # stop if no improvement after this many checks
 LR = 0.01
 
-USE_GRAPH = True   # False = control experiment (graph switched off)
-TAG = ("gnn" if USE_GRAPH else "gnn_nograph") + "_emb"
+USE_GRAPH = False  # False = control experiment (graph switched off)
+ENTITIES = ("card", "device", "holder")   # the kinds of connector node the GNN uses
+TAG = ("gnn" if USE_GRAPH else "gnn_nograph") + "_emb" + ("_holder" if "holder" in ENTITIES else "")
 
 torch.manual_seed(42)
 
@@ -22,6 +23,9 @@ g_train = build_graph(["train"])
 g_eval = build_graph(["train", "val"])
 print("train graph:", tuple(g_train["transaction"].x.shape),
       "| eval graph:", tuple(g_eval["transaction"].x.shape))
+print("train graph nodes -> cards:", g_train["card"].num_nodes, "| devices:", g_train["device"].num_nodes,
+      "| holders:", g_train["holder"].num_nodes)
+
 
 y_train = g_train["transaction"].y
 pos_weight = ((y_train == 0).sum() / (y_train == 1).sum()).float()
@@ -29,7 +33,7 @@ print("Fraud weight:", round(float(pos_weight), 1))
 
 model = FraudGNN(in_dim=g_train["transaction"].x.shape[1],
                  cat_sizes=g_train["transaction"].cat_sizes.tolist(),
-                 use_graph=USE_GRAPH)
+                 use_graph=USE_GRAPH, entities=ENTITIES)
 optimizer = torch.optim.Adam(model.parameters(), lr=LR, weight_decay=1e-5)
 
 val_mask = g_eval["transaction"].val_mask
@@ -76,7 +80,7 @@ for epoch in range(1, EPOCHS + 1):
 model.load_state_dict(torch.load(f"models/{TAG}_best.pt", weights_only=True))
 scores = val_scores()
 result = pd.DataFrame([{
-    "model": "GNN (card + device graph)" if USE_GRAPH else "Same model, graph switched off",
+    "model": "GNN (card + device + holder graph)" if USE_GRAPH else "Same model, graph switched off",
     "PR-AUC": average_precision_score(y_val, scores),
     "ROC-AUC": roc_auc_score(y_val, scores),
     "recall@prec50": recall_at_precision(y_val, scores, 0.50),

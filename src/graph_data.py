@@ -13,6 +13,22 @@ CAT_COLS = (["ProductCD", "card4", "card6", "P_emaildomain", "R_emaildomain"]
             + [f"M{k}" for k in range(1, 10)]
             + ["id_12", "id_15", "id_16", "id_28", "id_29", "id_30", "id_31", "id_33",
                "id_34", "id_35", "id_36", "id_37", "id_38", "DeviceType", "DeviceInfo"])
+def history(key_idx, d, is_train):
+    """For each payment: how many EARLIER training payments share its group, and how many were fraud."""
+    n = len(d)
+    prev_count, prev_fraud = np.zeros(n), np.zeros(n)
+    y = d["isFraud"].values
+    valid = key_idx != -1
+    tr = np.where(is_train & valid)[0]
+    order = tr[np.argsort(d["TransactionDT"].values[tr], kind="stable")]   # training rows, oldest first
+    s = pd.DataFrame({"k": key_idx[order], "y": y[order]})
+    prev_count[order] = s.groupby("k").cumcount().values                   # earlier payments in the group
+    prev_fraud[order] = s.groupby("k")["y"].cumsum().values - s["y"].values  # earlier frauds in the group
+    totals = s.groupby("k")["y"].agg(["size", "sum"])                      # whole training history per group
+    vm = (~is_train) & valid                                               # validation rows
+    prev_count[vm] = totals["size"].reindex(key_idx[vm]).fillna(0).values
+    prev_fraud[vm] = totals["sum"].reindex(key_idx[vm]).fillna(0).values
+    return prev_count, prev_fraud
 
 
 def build_graph(splits):
@@ -69,9 +85,31 @@ def build_graph(splits):
     dev = dev.where(~dev.isin(too_common))
     dev_idx, dev_names = pd.factorize(dev)
 
+    # ---- Cardholder nodes: same card + same region + same account start day ----
+    day = d["TransactionDT"] // 86400
+    start_day = (day - d["D1"]).round().astype("Int64").astype("string")
+    holder_key = d["card1"].astype("string") + "_" + d["addr1"].astype("string") + "_" + start_day
+    counts = holder_key[is_train].value_counts()
+    too_common = counts[counts > HUB_CAP].index
+    holder_key = holder_key.where(~holder_key.isin(too_common))
+    holder_idx, holder_names = pd.factorize(holder_key)
+
     # ---- Edges ----
     tx_ids = np.arange(len(d))
     has_dev = dev_idx != -1
+    has_holder = holder_idx != -1
+
+    
+    # ---- Fraud history of the cardholder and the card (earlier training payments only) ----
+    for name, idx in [("holder", holder_idx), ("card", card_idx)]:
+        pc, pf = history(idx, d, is_train)
+        X[name + "_prev_count"] = np.log1p(pc)
+        X[name + "_prev_fraud"] = np.log1p(pf)
+        X[name + "_fraud_rate"] = pf / (pc + 1)
+    X = X.astype("float32")
+
+
+
 
     # ---- Pack everything ----
     data = HeteroData()
@@ -86,10 +124,13 @@ def build_graph(splits):
     data.cat_names = list(cat_cols)          # names of the category columns, in order
     data["card"].num_nodes = len(card_names)
     data["device"].num_nodes = len(dev_names)
+    data["holder"].num_nodes = len(holder_names)
     data["transaction", "uses", "card"].edge_index = torch.tensor(
         np.stack([tx_ids, card_idx]), dtype=torch.long)
     data["transaction", "uses", "device"].edge_index = torch.tensor(
         np.stack([tx_ids[has_dev], dev_idx[has_dev]]), dtype=torch.long)
+    data["transaction", "by", "holder"].edge_index = torch.tensor(
+        np.stack([tx_ids[has_holder], holder_idx[has_holder]]), dtype=torch.long)
     return T.ToUndirected()(data)
 
 

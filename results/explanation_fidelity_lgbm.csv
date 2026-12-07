@@ -1,0 +1,4 @@
+method,score kept with only top 10 features (%),score drop when top 10 removed (%)
+shap,57.8,165.3
+leave_one_out,79.5,159.4
+random,-34.9,8.6
